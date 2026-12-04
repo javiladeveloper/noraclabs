@@ -552,7 +552,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <div className="flex flex-col items-center gap-1.5 sm:items-start">
             <div className="flex items-center gap-2.5">
               <Image
-                src="/logo-norac.png"
+                src="/logo-norac.svg"
+                unoptimized
                 alt="Norac Labs"
                 width={24}
                 height={24}

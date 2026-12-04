@@ -27,7 +27,8 @@ export function Navbar({
           className="flex items-center gap-2.5 text-sm font-bold tracking-tight"
         >
           <Image
-            src="/logo-norac.png"
+            src="/logo-norac.svg"
+            unoptimized
             alt="Norac Labs"
             width={28}
             height={28}
