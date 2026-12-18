@@ -6,11 +6,15 @@ export function ProjectCard({
   project,
   lang,
   dict,
+  variant = "personal",
 }: {
   project: Project;
   lang: Locale;
   dict: Dictionary;
+  /** "company": vitrina de la empresa — chip de para quién es, sin «Rol». */
+  variant?: "company" | "personal";
 }) {
+  const isCompany = variant === "company";
   return (
     <article
       className="group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-[0_8px_30px_-10px_var(--accent)]"
@@ -32,7 +36,16 @@ export function ProjectCard({
           />
           <h3 className="text-lg font-semibold">{project.name}</h3>
         </div>
-        <span className="font-mono text-xs text-muted">{project.year}</span>
+        {isCompany ? (
+          <span
+            className="rounded-full border px-2.5 py-1 text-[11px] font-medium"
+            style={{ borderColor: `${project.accent}66`, color: project.accent }}
+          >
+            {project.audience[lang]}
+          </span>
+        ) : (
+          <span className="font-mono text-xs text-muted">{project.year}</span>
+        )}
       </div>
 
       <p className="mt-3 text-sm font-medium" style={{ color: project.accent }}>
@@ -43,12 +56,14 @@ export function ProjectCard({
         {project.description[lang]}
       </p>
 
-      <p className="mt-4 text-xs text-muted">
+{!isCompany && (
+              <p className="mt-4 text-xs text-muted">
         <span className="font-semibold text-foreground">
-          {dict.projects.roleLabel}:
+          {dict.products.roleLabel}:
         </span>{" "}
         {project.role[lang]}
       </p>
+      )}
 
       <ul className="mt-4 flex flex-wrap gap-2">
         {project.tech.map((tech) => (
@@ -70,7 +85,7 @@ export function ProjectCard({
               rel="noreferrer"
               className="text-accent hover:underline"
             >
-              {dict.projects.visit} →
+              {dict.products.visit} →
             </a>
           )}
           {project.repo && (
@@ -80,7 +95,7 @@ export function ProjectCard({
               rel="noreferrer"
               className="text-muted hover:text-foreground"
             >
-              {dict.projects.code}
+              {dict.products.code}
             </a>
           )}
         </div>

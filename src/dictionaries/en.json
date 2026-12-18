@@ -1,100 +1,106 @@
 {
   "meta": {
-    "title": "Norac Labs E.I.R.L. — Software and AI automation for businesses",
-    "description": "Norac Labs E.I.R.L. (Tax ID / RUC 20616346548) is a Peruvian software company based in Tacna. We build our own products, such as Sania (clinic management) and LeadAI (AI-powered WhatsApp sales), and custom software for businesses."
+    "title": "Norac Labs — AI software that answers your WhatsApp | Peru",
+    "description": "Norac Labs E.I.R.L. (Tax ID / RUC 20616346548) is a Peruvian software company based in Tacna. We build Sania, FitCore, LeadAI and FacNow: business systems with an AI agent that answers WhatsApp and human support. We also build custom software.",
+    "founderTitle": "Jonathan Avila — Founder of Norac Labs",
+    "founderDescription": "Jonathan Avila, founder of Norac Labs: software engineer with 14+ years of experience in backend, applied AI and digital products."
   },
   "nav": {
-    "about": "About",
-    "services": "Services",
-    "experience": "Experience",
-    "projects": "Projects",
-    "faq": "FAQ",
+    "products": "Products",
+    "why": "Why us",
+    "custom": "Custom",
+    "founder": "Founder",
     "contact": "Contact",
     "resume": "Download CV"
   },
   "hero": {
-    "greeting": "Hi, I'm",
-    "name": "Jonathan Avila",
-    "role": "Founder of Norac Labs · Software Engineer",
-    "pitch": "We digitize and automate your business.",
-    "tagline": "We turn your manual processes into intelligent systems: apps, websites and AI automation. 14+ years building custom software.",
-    "ctaProjects": "View projects",
+    "empresa": "NORAC LABS E.I.R.L. · Peruvian software company · Tacna",
+    "title": "Software that serves your customers for you.",
+    "tagline": "We build systems for clinics, gyms, restaurants and businesses in Peru. Each one ships with an AI agent that answers your WhatsApp day and night, and a team of people who stay with you.",
+    "ctaProducts": "See products",
     "ctaContact": "Let's talk",
-    "empresa": "NORAC LABS E.I.R.L. · Peruvian software company · Tacna, Peru"
+    "orbitCta": "See product"
   },
-  "about": {
-    "title": "About me",
-    "infoTitle": "Details",
+  "products": {
+    "title": "Products",
+    "subtitle": "Our own software, in production, with paying customers",
+    "featured": "Our flagship product",
+    "featuredStat": "clinics already run on Sania",
+    "visit": "Visit",
+    "code": "Code",
+    "roleLabel": "Role",
+    "saniaFeatures": [
+      "Scheduling and appointments",
+      "Clinical records",
+      "Payments, cash register and reports",
+      "Staff app for Android and iPhone",
+      "Sani, the agent that books over WhatsApp"
+    ]
+  },
+  "why": {
+    "title": "Why Norac Labs",
+    "subtitle": "Technology that works, and people who answer"
+  },
+  "custom": {
+    "title": "Custom software",
+    "subtitle": "Need something of your own? We build that too",
+    "body": "If none of our products fits, we design and build your system with the same experience and the same support.",
+    "stepsTitle": "How we work"
+  },
+  "founder": {
+    "title": "Who's behind it",
+    "body": "Norac Labs was founded by Jonathan Avila, a software engineer with 14+ years building systems in fintech, healthcare and regulated industries. He leads product and technology for every solution the company ships.",
+    "cta": "Meet the founder",
+    "back": "Back to Norac Labs",
+    "eyebrow": "Founder of Norac Labs",
+    "name": "Jonathan Avila",
+    "role": "Software engineer · Applied AI",
+    "aboutTitle": "About me",
     "labelLocation": "Location",
     "labelNationality": "Nationality",
     "labelLanguages": "Languages",
-    "labelAvailability": "Availability",
-    "labelPhone": "Phone",
-    "labelWhatsapp": "WhatsApp",
     "labelEmail": "Email",
-    "body": "I'm a software engineer with 14+ years of experience (since 2012), focused on backend and with strong range across fullstack and AI engineering. I design scalable architectures and take generative AI from prototype to production: RAG systems, LLM agents and NLP pipelines in Python, obsessed with reliability, accuracy and cost at scale. I've delivered solutions in fintech, healthcare and regulated domains for clients like Coca-Cola Andina, Naranja X and AUNA, and I've founded and built my own products.",
+    "body2": "I'm a software engineer with 14+ years of experience (since 2012), focused on backend and with strong range across fullstack and AI engineering. I design scalable architectures and take generative AI from prototype to production: RAG systems, LLM agents and NLP pipelines, obsessed with reliability, accuracy and cost at scale. Before founding Norac Labs I worked in engineering teams that delivered solutions for companies such as Coca-Cola Andina, Naranja X and AUNA.",
     "skillsTitle": "Skill map",
-    "skillsHint": "Everything starts from programming fundamentals at the center; from there my career branches fan out. Click a branch to focus it and hover each technology to see its detail."
-  },
-  "services": {
-    "title": "Services",
-    "subtitle": "How we help your business"
-  },
-  "benefits": {
-    "title": "Why choose us",
-    "subtitle": "Technology without the headaches"
-  },
-  "process": {
-    "title": "How we work",
-    "subtitle": "Simple, clear, end to end"
+    "skillsHint": "Everything starts from programming fundamentals at the center; from there my career branches fan out. Click a branch to focus it and hover each technology to see its detail.",
+    "experienceTitle": "Experience",
+    "present": "Present",
+    "otherTitle": "Other projects",
+    "otherSubtitle": "Products and experiments I built before or alongside"
   },
   "faq": {
     "title": "Frequently asked questions",
-    "subtitle": "What everyone asks"
-  },
-  "tech": {
-    "title": "Technologies we work with"
+    "subtitle": "What businesses ask us"
   },
   "cta": {
-    "title": "Got an idea in mind?",
-    "body": "Tell us what you need and we'll help you make it real.",
+    "title": "Want to see how it would work for your business?",
+    "body": "Message us and we'll walk you through the product in a short call, using your own cases.",
     "button": "Let's talk on WhatsApp"
-  },
-  "experience": {
-    "title": "Experience",
-    "present": "Present"
-  },
-  "projects": {
-    "title": "Own projects",
-    "subtitle": "Products I've created",
-    "visit": "Visit",
-    "code": "Code",
-    "roleLabel": "Role"
   },
   "contact": {
     "title": "Contact",
-    "subtitle": "Let's make your project real",
-    "body": "Tell me what you need and I'll reply fast. Fill in the details and choose how to reach me.",
+    "subtitle": "Let's talk",
+    "body": "Tell us what you need: one of our products or something custom. We reply fast.",
     "email": "Send email",
-    "whatsapp": "Message me on WhatsApp",
+    "whatsapp": "Message us on WhatsApp",
     "form": {
       "name": "Your name",
       "email": "Your email (optional)",
       "company": "Company or business (optional)",
       "phone": "Your phone (optional)",
-      "type": "Project type",
+      "type": "What do you need?",
       "typeOptions": {
         "app": "Mobile app",
         "web": "Website / Landing",
         "ecommerce": "Online store",
         "system": "Management system",
         "ai": "AI automation",
-        "chatbot": "Chatbot / AI assistant",
+        "chatbot": "AI agent for WhatsApp",
         "integration": "Integrations (payments, WhatsApp…)",
         "api": "API / Backend",
         "consulting": "Consulting / Advisory",
         "maintenance": "Maintenance / Support",
-        "other": "Other"
+        "other": "One of your products / Other"
       },
       "budget": "Estimated budget",
       "budgetOptions": {
@@ -118,18 +124,18 @@
         "referral": "Referral",
         "other": "Other"
       },
-      "message": "Tell me what you need…",
+      "message": "Tell us what you need…",
       "sendEmail": "Send",
       "sendWhatsapp": "Send by WhatsApp",
       "sending": "Sending…",
-      "success": "Thanks! I got your message and will reply soon.",
-      "error": "Something went wrong. Message me on WhatsApp or try again.",
+      "success": "Thanks! We got your message and will reply soon.",
+      "error": "Something went wrong. Message us on WhatsApp or try again.",
       "rateLimit": "Please wait a moment before sending another message.",
       "subject": "New contact from noraclabs.com"
     }
   },
   "footer": {
     "rights": "All rights reserved.",
-    "direccion": "Cal. José Olaya 110, Urb. Bolognesi, Tacna, Peru"
+    "products": "Products"
   }
 }

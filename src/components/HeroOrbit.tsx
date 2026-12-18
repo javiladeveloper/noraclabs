@@ -11,6 +11,8 @@ export type OrbitProduct = {
   label: string;
   stat: string;
   cta: string;
+  /** Adónde lleva «Ver producto» (por defecto, la sección de productos). */
+  href?: string;
 };
 
 /** Position, parallax depth and idle-float settings per card slot. */
@@ -27,11 +29,30 @@ const SLOTS = [
 ];
 
 /**
+ * Vitrina de la empresa (2026-12-16): con 4 productos las cartas van en un
+ * rombo alrededor del logo de Norac Labs, más grandes y sin amontonarse.
+ */
+const SLOTS_4 = [
+  { left: "4%", top: "8%", depth: 0.9, dur: "7s", delay: "0s", tilt: "-2deg" },
+  { left: "54%", top: "2%", depth: 0.7, dur: "8.5s", delay: "-2s", tilt: "2deg" },
+  { left: "0%", top: "62%", depth: 0.75, dur: "9s", delay: "-1s", tilt: "1.5deg" },
+  { left: "52%", top: "68%", depth: 1, dur: "7.5s", delay: "-4s", tilt: "-1.5deg" },
+];
+
+/**
  * The product ecosystem floating as glowing cards that drift idly and lean
  * toward the cursor. Clicking a card opens a detail panel with its stat.
  * Collapses to a tappable chip row on mobile.
  */
-export function HeroOrbit({ products }: { products: OrbitProduct[] }) {
+export function HeroOrbit({
+  products,
+  hub,
+}: {
+  products: OrbitProduct[];
+  /** Logo al centro de la órbita (la marca madre). */
+  hub?: { src: string; alt: string };
+}) {
+  const slots = products.length <= 4 ? SLOTS_4 : SLOTS;
   const wrapRefs = useRef<(HTMLDivElement | null)[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
 
@@ -51,7 +72,7 @@ export function HeroOrbit({ products }: { products: OrbitProduct[] }) {
     const ny = ((e.clientY - r.top) / r.height - 0.5) * 2;
     wrapRefs.current.forEach((el, i) => {
       if (!el) return;
-      const d = SLOTS[i % SLOTS.length].depth;
+      const d = slots[i % slots.length].depth;
       el.style.transform = `translate(${(nx * 14 * d).toFixed(1)}px, ${(ny * 14 * d).toFixed(1)}px)`;
     });
   };
@@ -91,7 +112,7 @@ export function HeroOrbit({ products }: { products: OrbitProduct[] }) {
         <p className="text-[11px] text-muted">{p.label}</p>
       </div>
       <a
-        href="#projects"
+        href={p.href ?? "#productos"}
         className="shrink-0 text-xs font-semibold text-accent hover:underline"
         onClick={() => setSelected(null)}
       >
@@ -118,8 +139,24 @@ export function HeroOrbit({ products }: { products: OrbitProduct[] }) {
           aria-hidden
         />
 
+        {hub && (
+          <div
+            className="hero-rise absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-3xl border border-border bg-card/90 shadow-[0_20px_60px_-20px_var(--accent)] backdrop-blur"
+            style={{ ["--rise-delay" as string]: "240ms" }}
+          >
+            <Image
+              src={hub.src}
+              alt={hub.alt}
+              width={64}
+              height={64}
+              unoptimized
+              className="h-16 w-16"
+            />
+          </div>
+        )}
+
         {products.map((p, i) => {
-          const s = SLOTS[i % SLOTS.length];
+          const s = slots[i % slots.length];
           return (
             <div
               key={p.slug}

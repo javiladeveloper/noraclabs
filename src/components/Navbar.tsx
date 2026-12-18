@@ -11,12 +11,11 @@ export function Navbar({
   dict: Dictionary;
 }) {
   const links = [
-    { href: `/${lang}#about`, label: dict.nav.about },
-    { href: `/${lang}#services`, label: dict.nav.services },
-    { href: `/${lang}#experience`, label: dict.nav.experience },
-    { href: `/${lang}#projects`, label: dict.nav.projects },
-    { href: `/${lang}#faq`, label: dict.nav.faq },
-    { href: `/${lang}#contact`, label: dict.nav.contact },
+    { href: `/${lang}#productos`, label: dict.nav.products },
+    { href: `/${lang}#por-que`, label: dict.nav.why },
+    { href: `/${lang}#a-medida`, label: dict.nav.custom },
+    { href: `/${lang}/fundador`, label: dict.nav.founder },
+    { href: `/${lang}#contacto`, label: dict.nav.contact },
   ];
 
   return (

@@ -1,16 +1,18 @@
+import type { Metadata } from "next";
+import { Fragment } from "react";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { getDictionary, hasLocale } from "@/dictionaries";
+import { getDictionary, hasLocale, locales } from "@/dictionaries";
 import { projects } from "@/data/projects";
-import { profile, experience } from "@/data/profile";
-import { metrics, services } from "@/data/highlights";
-import { steps, benefits, techBadges } from "@/data/content";
+import { profile } from "@/data/profile";
+import { services } from "@/data/highlights";
+import { steps } from "@/data/content";
+import { company, companyFaqs, companyMetrics, pillars } from "@/data/company";
 import { Navbar } from "@/components/Navbar";
 import { ProjectCard } from "@/components/ProjectCard";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { TiltCard } from "@/components/TiltCard";
 import { HeroOrbit } from "@/components/HeroOrbit";
-import { SkillGraph } from "@/components/SkillGraph";
 import { Reveal } from "@/components/Reveal";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
@@ -18,67 +20,50 @@ import { ContactForm } from "@/components/ContactForm";
 import { CountUp } from "@/components/CountUp";
 import { Icon } from "@/components/Icon";
 import { Faq } from "@/components/Faq";
+import { SiteFooter } from "@/components/SiteFooter";
 
+export async function generateMetadata({
+  params,
+}: PageProps<"/[lang]">): Promise<Metadata> {
+  const { lang } = await params;
+  if (!hasLocale(lang)) return {};
+  return {
+    alternates: {
+      canonical: `/${lang}`,
+      languages: {
+        ...Object.fromEntries(locales.map((l) => [l, `/${l}`])),
+        "x-default": "/es",
+      },
+    },
+  };
+}
+
+/**
+ * Home de la EMPRESA (2026-12-16). Antes era el portafolio personal de Jonathan;
+ * eso vive ahora en /fundador. Aquí: qué hace Norac Labs, sus productos, por qué
+ * elegirla, software a medida y contacto.
+ */
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
 
-  const resume = profile.resume[lang];
+  const showcase = projects.filter((p) => p.showcase);
+  const [featured, ...rest] = showcase;
 
-  const orbitInfo: Record<
-    string,
-    { label: Record<typeof lang, string>; stat: Record<typeof lang, string> }
-  > = {
-    fitcore: {
-      label: { es: "Gimnasios", en: "Gyms" },
-      stat: { es: "En producción · Perú", en: "In production · Peru" },
-    },
-    sania: {
-      label: { es: "Clínicas", en: "Clinics" },
-      stat: { es: "En producción · Perú", en: "In production · Peru" },
-    },
-    leadai: {
-      label: { es: "Ventas por WhatsApp", en: "WhatsApp sales" },
-      stat: { es: "En producción · Perú", en: "In production · Peru" },
-    },
-    wappido: {
-      label: { es: "Restaurantes", en: "Restaurants" },
-      stat: { es: "En producción · Perú", en: "In production · Peru" },
-    },
-    "niami-niami": {
-      label: { es: "App de comensales", en: "Diner app" },
-      stat: { es: "Android · Perú", en: "Android · Peru" },
-    },
-    facnow: {
-      label: { es: "Facturación SUNAT", en: "e-Invoicing" },
-      stat: { es: "En producción · Perú", en: "In production · Peru" },
-    },
-    "light-drive": {
-      label: { es: "Movilidad", en: "Mobility" },
-      stat: { es: "Android + iOS · Tacna", en: "Android + iOS · Tacna" },
-    },
-    "ciudadano-alerta": {
-      label: { es: "Seguridad ciudadana", en: "Public safety" },
-      stat: { es: "Desde 2024", en: "Since 2024" },
-    },
-    helpet: {
-      label: { es: "Mascotas", en: "Pets" },
-      stat: { es: "Desde 2023", en: "Since 2023" },
-    },
-  };
-  const orbitProducts = projects.slice(0, 9).map((p) => ({
+  const orbitProducts = showcase.map((p) => ({
     slug: p.slug,
     name: p.name,
     icon: p.icon,
     accent: p.accent,
-    label: orbitInfo[p.slug]?.label[lang] ?? "",
-    stat: orbitInfo[p.slug]?.stat[lang] ?? p.year,
-    cta: lang === "es" ? "Ver proyecto" : "View project",
+    label: p.audience[lang],
+    stat: p.tagline[lang],
+    cta: dict.hero.orbitCta,
+    href: `#producto-${p.slug}`,
   }));
 
-  const pitchWords = dict.hero.pitch.split(" ");
-  const afterPitch = 140 + pitchWords.length * 80;
+  const titleWords = dict.hero.title.split(" ");
+  const afterTitle = 140 + titleWords.length * 80;
 
   return (
     <>
@@ -88,7 +73,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <main className="mx-auto max-w-6xl px-6 sm:px-8">
         {/* Hero */}
         <section className="relative flex min-h-[86vh] items-center py-20">
-          {/* Full-bleed neural-network backdrop + drifting gradient orbs */}
           <div
             className="full-bleed pointer-events-none absolute inset-y-0 -z-10 overflow-hidden"
             aria-hidden
@@ -115,70 +99,60 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <div>
               {/* La empresa primero (2026-10-05): Apple verifica que el sitio sea de
                   la organización (migración de la cuenta de desarrollador). */}
-              <p className="hero-rise mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-muted">
+              <p className="hero-rise text-sm font-medium text-muted">
                 {dict.hero.empresa}
               </p>
-              <p className="hero-rise text-sm font-medium text-accent">
-                {dict.hero.greeting}{" "}
-                <span className="text-foreground">{dict.hero.name}</span>
-                {" · "}
-                {dict.hero.role}
-              </p>
-              <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-6xl">
-                {pitchWords.map((w, i) => (
-                  <span
-                    key={`${w}-${i}`}
-                    className="word-rise"
-                    style={{ ["--word-delay" as string]: `${140 + i * 80}ms` }}
-                  >
-                    {w}
-                    {i < pitchWords.length - 1 ? " " : ""}
-                  </span>
+              <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-6xl">
+                {/* El espacio va FUERA de la palabra: dentro de un inline-block
+                    el espacio final se recorta y las palabras salen pegadas. */}
+                {titleWords.map((w, i) => (
+                  <Fragment key={`${w}-${i}`}>
+                    <span
+                      className="word-rise"
+                      style={{ ["--word-delay" as string]: `${140 + i * 80}ms` }}
+                    >
+                      {w}
+                    </span>
+                    {i < titleWords.length - 1 ? " " : null}
+                  </Fragment>
                 ))}
               </h1>
               <p
                 className="hero-rise mt-6 max-w-xl text-lg leading-relaxed text-muted"
-                style={{ ["--rise-delay" as string]: `${afterPitch}ms` }}
+                style={{ ["--rise-delay" as string]: `${afterTitle}ms` }}
               >
                 {dict.hero.tagline}
               </p>
               <div
                 className="hero-rise mt-8 flex flex-wrap gap-4"
-                style={{ ["--rise-delay" as string]: `${afterPitch + 120}ms` }}
+                style={{ ["--rise-delay" as string]: `${afterTitle + 120}ms` }}
               >
                 <a
-                  href={`#projects`}
+                  href="#productos"
                   className="btn-shine rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition-transform hover:scale-[1.04]"
                 >
-                  {dict.hero.ctaProjects}
+                  {dict.hero.ctaProducts}
                 </a>
                 <a
-                  href={`#contact`}
+                  href="#contacto"
                   className="rounded-full border border-border px-6 py-3 text-sm font-semibold transition-colors hover:border-accent"
                 >
                   {dict.hero.ctaContact}
                 </a>
-                {resume && (
-                  <a
-                    href={resume}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="rounded-full border border-border px-6 py-3 text-sm font-semibold text-muted transition-colors hover:text-foreground"
-                  >
-                    {dict.nav.resume}
-                  </a>
-                )}
               </div>
             </div>
 
-            <HeroOrbit products={orbitProducts} />
+            <HeroOrbit
+              products={orbitProducts}
+              hub={{ src: "/logo-norac.svg", alt: "Norac Labs" }}
+            />
           </div>
         </section>
 
-        {/* Metrics */}
+        {/* Cifras de la empresa */}
         <Reveal>
           <section className="grid grid-cols-2 gap-6 border-t border-border py-12 sm:grid-cols-4">
-            {metrics.map((m) => (
+            {companyMetrics.map((m) => (
               <div key={m.value} className="text-center sm:text-left">
                 <div className="text-3xl font-bold tracking-tight text-accent sm:text-4xl">
                   <CountUp value={m.value} />
@@ -191,125 +165,182 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </section>
         </Reveal>
 
-        {/* About */}
-        <section id="about" className="scroll-mt-24 border-t border-border py-20">
-          <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.about.title}
-            </h2>
-            <div className="mt-6 grid gap-8 md:grid-cols-[1.5fr_1fr]">
-              <p className="text-lg leading-relaxed text-muted">
-                {dict.about.body}
-              </p>
-              {/* Personal details card */}
-              <div className="rounded-2xl border border-border bg-card/50 p-6">
-                <div className="mx-auto mb-5 w-36 rounded-2xl bg-gradient-to-br from-accent via-violet-500 to-fuchsia-500 p-[2px] shadow-[0_16px_50px_-18px_var(--accent)]">
-                  <div className="relative aspect-square overflow-hidden rounded-[calc(1rem-2px)]">
-                    <Image
-                      src="/portrait.png"
-                      alt={profile.fullName}
-                      fill
-                      sizes="9rem"
-                      className="object-cover"
-                    />
-                  </div>
-                </div>
-                <p className="text-center text-sm font-semibold text-foreground">
-                  {profile.fullName}
-                </p>
-                <dl className="mt-4 space-y-3 text-sm">
-                  {[
-                    { l: dict.about.labelLocation, v: profile.location[lang] },
-                    { l: dict.about.labelNationality, v: profile.nationality[lang] },
-                    { l: dict.about.labelLanguages, v: profile.languages[lang] },
-                    { l: dict.about.labelAvailability, v: profile.availability[lang] },
-                  ].map((row) => (
-                    <div key={row.l} className="flex flex-col">
-                      <dt className="text-xs uppercase tracking-wide text-muted/70">
-                        {row.l}
-                      </dt>
-                      <dd className="text-foreground">{row.v}</dd>
-                    </div>
-                  ))}
-                  <div className="flex flex-col">
-                    <dt className="text-xs uppercase tracking-wide text-muted/70">
-                      {dict.about.labelWhatsapp}
-                    </dt>
-                    <dd>
-                      <a
-                        href={`https://wa.me/${profile.whatsapp}`}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-accent hover:underline"
-                      >
-                        +51 986 110 558
-                      </a>
-                    </dd>
-                  </div>
-                  <div className="flex flex-col">
-                    <dt className="text-xs uppercase tracking-wide text-muted/70">
-                      {dict.about.labelPhone}
-                    </dt>
-                    <dd>
-                      <a
-                        href={`tel:${profile.phone.replace(/\s/g, "")}`}
-                        className="text-foreground hover:text-accent"
-                      >
-                        {profile.phone}
-                      </a>
-                    </dd>
-                  </div>
-                  <div className="flex flex-col">
-                    <dt className="text-xs uppercase tracking-wide text-muted/70">
-                      {dict.about.labelEmail}
-                    </dt>
-                    <dd>
-                      <a
-                        href={`mailto:${profile.email}`}
-                        className="text-foreground hover:text-accent"
-                      >
-                        {profile.email}
-                      </a>
-                    </dd>
-                  </div>
-                </dl>
-              </div>
-            </div>
-          </Reveal>
-          <Reveal delay={80}>
-            <h3 className="mt-10 text-sm font-semibold text-foreground">
-              {dict.about.skillsTitle}
-            </h3>
-            <p className="mt-2 max-w-2xl text-sm text-muted">
-              {dict.about.skillsHint}
-            </p>
-            <div className="mt-6">
-              <SkillGraph lang={lang} />
-            </div>
-          </Reveal>
-        </section>
-
-        {/* Services */}
+        {/* Productos */}
         <section
-          id="services"
+          id="productos"
           className="scroll-mt-24 border-t border-border py-20"
         >
           <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.services.title}
+            <h2 className="text-sm font-semibold text-accent">
+              {dict.products.title}
             </h2>
-            <p className="mt-2 text-2xl font-bold tracking-tight">
-              {dict.services.subtitle}
+            <p className="mt-2 text-3xl font-bold tracking-tight">
+              {dict.products.subtitle}
+            </p>
+          </Reveal>
+
+          {/* Sania, el producto principal */}
+          {featured && (
+            <Reveal delay={60}>
+              <article
+                id={`producto-${featured.slug}`}
+                className="relative mt-10 scroll-mt-28 overflow-hidden rounded-3xl border bg-card p-8 sm:p-10"
+                style={{
+                  borderColor: `${featured.accent}66`,
+                  boxShadow: `0 30px 80px -40px ${featured.accent}`,
+                }}
+              >
+                <div
+                  className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full opacity-25 blur-3xl"
+                  style={{ background: featured.accent }}
+                  aria-hidden
+                />
+                <div className="relative grid gap-10 lg:grid-cols-[1.3fr_1fr]">
+                  <div>
+                    <p
+                      className="text-xs font-semibold"
+                      style={{ color: featured.accent }}
+                    >
+                      {dict.products.featured}
+                    </p>
+                    <div className="mt-4 flex items-center gap-4">
+                      <Image
+                        src={featured.icon}
+                        alt=""
+                        width={56}
+                        height={56}
+                        className="h-14 w-14 rounded-2xl border border-border object-contain"
+                      />
+                      <div>
+                        <h3 className="text-2xl font-bold">{featured.name}</h3>
+                        <p className="text-sm text-muted">
+                          {featured.audience[lang]}
+                        </p>
+                      </div>
+                    </div>
+                    <p className="mt-6 text-xl font-semibold leading-snug">
+                      {featured.tagline[lang]}
+                    </p>
+                    <p className="mt-4 leading-relaxed text-muted">
+                      {featured.description[lang]}
+                    </p>
+                    {featured.url && (
+                      <a
+                        href={featured.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-8 inline-flex rounded-full px-6 py-3 text-sm font-semibold text-white transition-transform hover:scale-[1.04]"
+                        style={{ background: featured.accent }}
+                      >
+                        {dict.products.visit} {featured.name}
+                      </a>
+                    )}
+                  </div>
+
+                  <div className="flex flex-col justify-between gap-8 rounded-2xl border border-border bg-background/40 p-6">
+                    <div>
+                      <div
+                        className="text-5xl font-bold tracking-tight"
+                        style={{ color: featured.accent }}
+                      >
+                        <CountUp value="+80" />
+                      </div>
+                      <p className="mt-1 text-sm text-muted">
+                        {dict.products.featuredStat}
+                      </p>
+                    </div>
+                    <ul className="space-y-3 text-sm">
+                      {dict.products.saniaFeatures.map((f) => (
+                        <li key={f} className="flex items-start gap-3">
+                          <svg
+                            width="18"
+                            height="18"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke={featured.accent}
+                            strokeWidth="2.4"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="mt-0.5 shrink-0"
+                            aria-hidden
+                          >
+                            <path d="M5 12.5 10 17 19 7" />
+                          </svg>
+                          <span>{f}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </Reveal>
+          )}
+
+          <div className="mt-6 grid gap-6 md:grid-cols-3">
+            {rest.map((project, i) => (
+              <Reveal
+                key={project.slug}
+                delay={i * 70}
+                direction="zoom"
+                className="h-full"
+              >
+                <div id={`producto-${project.slug}`} className="h-full scroll-mt-28">
+                  <TiltCard>
+                    <ProjectCard
+                      project={project}
+                      lang={lang}
+                      dict={dict}
+                      variant="company"
+                    />
+                  </TiltCard>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
+        {/* Por qué Norac Labs */}
+        <section id="por-que" className="scroll-mt-24 border-t border-border py-20">
+          <Reveal>
+            <h2 className="text-sm font-semibold text-accent">{dict.why.title}</h2>
+            <p className="mt-2 text-3xl font-bold tracking-tight">
+              {dict.why.subtitle}
+            </p>
+          </Reveal>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2">
+            {pillars.map((b, i) => (
+              <Reveal key={b.icon} delay={i * 70}>
+                <div className="flex h-full gap-5 rounded-2xl border border-border bg-card/50 p-6">
+                  <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent">
+                    <Icon name={b.icon} />
+                  </span>
+                  <div>
+                    <h3 className="text-lg font-semibold">{b.title[lang]}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-muted">
+                      {b.body[lang]}
+                    </p>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
+        {/* Software a medida */}
+        <section id="a-medida" className="scroll-mt-24 border-t border-border py-20">
+          <Reveal>
+            <h2 className="text-sm font-semibold text-accent">{dict.custom.title}</h2>
+            <p className="mt-2 text-3xl font-bold tracking-tight">
+              {dict.custom.subtitle}
+            </p>
+            <p className="mt-4 max-w-2xl leading-relaxed text-muted">
+              {dict.custom.body}
             </p>
           </Reveal>
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {services.map((s, i) => (
-              <Reveal
-                key={s.icon}
-                delay={i * 70}
-                direction={i % 2 === 0 ? "left" : "right"}
-              >
-                <div className="group flex h-full gap-4 rounded-2xl border border-border bg-card/50 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/60 hover:shadow-[0_8px_30px_-10px_var(--accent)]">
+              <Reveal key={s.icon} delay={i * 70}>
+                <div className="flex h-full gap-4 rounded-2xl border border-border bg-card/50 p-6">
                   <ServiceIcon name={s.icon} />
                   <div>
                     <h3 className="font-semibold">{s.title[lang]}</h3>
@@ -321,173 +352,78 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               </Reveal>
             ))}
           </div>
-        </section>
 
-        {/* Benefits — why choose us */}
-        <section className="scroll-mt-24 border-t border-border py-20">
           <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.benefits.title}
-            </h2>
-            <p className="mt-2 text-2xl font-bold tracking-tight">
-              {dict.benefits.subtitle}
-            </p>
+            <h3 className="mt-16 text-lg font-semibold">{dict.custom.stepsTitle}</h3>
           </Reveal>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {benefits.map((b, i) => (
-              <Reveal key={b.icon} delay={i * 70} direction="zoom">
-                <div className="group h-full rounded-2xl border border-border bg-card/50 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/60 hover:shadow-[0_8px_30px_-10px_var(--accent)]">
-                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border text-accent transition-colors group-hover:border-accent/60">
-                    <Icon name={b.icon} />
-                  </span>
-                  <h3 className="mt-4 font-semibold">{b.title[lang]}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">
-                    {b.body[lang]}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </section>
-
-        {/* Process — how we work */}
-        <section className="scroll-mt-24 border-t border-border py-20">
-          <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.process.title}
-            </h2>
-            <p className="mt-2 text-2xl font-bold tracking-tight">
-              {dict.process.subtitle}
-            </p>
-          </Reveal>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {/* Es una secuencia real: por eso los pasos van numerados. */}
+          <ol className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((s, i) => (
               <Reveal key={s.icon} delay={i * 90}>
-                <div className="relative h-full rounded-2xl border border-border bg-card/50 p-6">
+                <li className="relative h-full rounded-2xl border border-border bg-card/50 p-6">
                   <span className="absolute right-5 top-5 text-4xl font-bold text-border">
                     {i + 1}
                   </span>
                   <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent/15 text-accent">
                     <Icon name={s.icon} />
                   </span>
-                  <h3 className="mt-4 font-semibold">{s.title[lang]}</h3>
+                  <h4 className="mt-4 font-semibold">{s.title[lang]}</h4>
                   <p className="mt-2 text-sm leading-relaxed text-muted">
                     {s.body[lang]}
                   </p>
-                </div>
+                </li>
               </Reveal>
             ))}
-          </div>
+          </ol>
         </section>
 
-        {/* Experience — timeline */}
-        <section
-          id="experience"
-          className="scroll-mt-24 border-t border-border py-20"
-        >
+        {/* Quién está detrás */}
+        <section className="border-t border-border py-20">
           <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.experience.title}
-            </h2>
-          </Reveal>
-          <div className="mt-10 ml-2 border-l border-border">
-            {experience.map((item, i) => (
-              <Reveal key={item.company} delay={i * 60} direction="left">
-                <div className="relative pb-10 pl-8 last:pb-0">
-                  {/* timeline dot */}
-                  <span
-                    className="absolute -left-[7px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-background"
-                    style={{ background: "var(--accent)" }}
-                    aria-hidden
+            <div className="grid items-center gap-8 rounded-3xl border border-border bg-card/50 p-8 sm:grid-cols-[auto_1fr] sm:p-10">
+              <div className="mx-auto w-32 rounded-2xl bg-gradient-to-br from-accent via-violet-500 to-fuchsia-500 p-[2px] sm:mx-0">
+                <div className="relative aspect-square overflow-hidden rounded-[calc(1rem-2px)]">
+                  <Image
+                    src="/portrait.png"
+                    alt={profile.fullName}
+                    fill
+                    sizes="8rem"
+                    className="object-cover"
                   />
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="text-lg font-semibold">{item.role[lang]}</h3>
-                    <span className="font-mono text-xs text-muted">
-                      {item.start} — {item.end || dict.experience.present}
-                    </span>
-                  </div>
-                  <p className="text-sm font-medium text-accent">
-                    {item.company}
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">
-                    {item.description[lang]}
-                  </p>
                 </div>
-              </Reveal>
-            ))}
-          </div>
-        </section>
-
-        {/* Projects */}
-        <section
-          id="projects"
-          className="scroll-mt-24 border-t border-border py-20"
-        >
-          <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.projects.title}
-            </h2>
-            <p className="mt-2 text-2xl font-bold tracking-tight">
-              {dict.projects.subtitle}
-            </p>
-          </Reveal>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2">
-            {projects.map((project, i) => (
-              <Reveal
-                key={project.slug}
-                delay={i * 70}
-                direction="zoom"
-                className="h-full"
-              >
-                <TiltCard>
-                  <ProjectCard project={project} lang={lang} dict={dict} />
-                </TiltCard>
-              </Reveal>
-            ))}
-          </div>
-        </section>
-
-        {/* Tech badges */}
-        <section className="border-t border-border py-14">
-          <Reveal>
-            <p className="text-center text-xs font-semibold uppercase tracking-widest text-muted">
-              {dict.tech.title}
-            </p>
-            <div className="marquee-mask mt-6 overflow-hidden">
-              <div className="marquee-track items-center">
-                {[...techBadges, ...techBadges].map((t, i) => (
-                  <span
-                    key={`${t}-${i}`}
-                    className="mr-14 whitespace-nowrap text-base font-medium text-muted/80"
-                    aria-hidden={i >= techBadges.length}
-                  >
-                    {t}
-                  </span>
-                ))}
+              </div>
+              <div>
+                <h2 className="text-sm font-semibold text-accent">
+                  {dict.founder.title}
+                </h2>
+                <p className="mt-3 max-w-2xl leading-relaxed text-muted">
+                  {dict.founder.body}
+                </p>
+                <a
+                  href={`/${lang}/fundador`}
+                  className="mt-6 inline-flex rounded-full border border-border px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent"
+                >
+                  {dict.founder.cta}
+                </a>
               </div>
             </div>
           </Reveal>
         </section>
 
         {/* FAQ */}
-        <section
-          id="faq"
-          className="scroll-mt-24 border-t border-border py-20"
-        >
+        <section id="faq" className="scroll-mt-24 border-t border-border py-20">
           <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.faq.title}
-            </h2>
-            <p className="mt-2 text-2xl font-bold tracking-tight">
+            <h2 className="text-sm font-semibold text-accent">{dict.faq.title}</h2>
+            <p className="mt-2 text-3xl font-bold tracking-tight">
               {dict.faq.subtitle}
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <Faq lang={lang} />
+            <Faq lang={lang} items={companyFaqs} />
           </Reveal>
         </section>
 
-        {/* CTA banner */}
+        {/* CTA */}
         <section className="py-16">
           <Reveal direction="zoom">
             <div className="relative overflow-hidden rounded-3xl border border-accent/30 bg-accent/10 px-8 py-14 text-center">
@@ -503,11 +439,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
                   {dict.cta.title}
                 </h2>
-                <p className="mx-auto mt-3 max-w-md text-muted">
-                  {dict.cta.body}
-                </p>
+                <p className="mx-auto mt-3 max-w-md text-muted">{dict.cta.body}</p>
                 <a
-                  href={`https://wa.me/${profile.whatsapp}`}
+                  href={`https://wa.me/${company.whatsapp}`}
                   target="_blank"
                   rel="noreferrer"
                   className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-7 py-3.5 text-sm font-semibold text-black transition-transform hover:scale-105"
@@ -522,16 +456,11 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </Reveal>
         </section>
 
-        {/* Contact */}
-        <section
-          id="contact"
-          className="scroll-mt-24 border-t border-border py-20"
-        >
+        {/* Contacto */}
+        <section id="contacto" className="scroll-mt-24 border-t border-border py-20">
           <Reveal>
-            <h2 className="text-sm font-semibold uppercase tracking-widest text-accent">
-              {dict.contact.title}
-            </h2>
-            <p className="mt-2 text-2xl font-bold tracking-tight">
+            <h2 className="text-sm font-semibold text-accent">{dict.contact.title}</h2>
+            <p className="mt-2 text-3xl font-bold tracking-tight">
               {dict.contact.subtitle}
             </p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
@@ -539,59 +468,16 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </p>
             <ContactForm
               dict={dict}
-              email={profile.email}
-              whatsapp={profile.whatsapp}
+              email={company.email}
+              whatsapp={company.whatsapp}
               formKey={profile.web3formsKey}
             />
           </Reveal>
         </section>
       </main>
 
-      <footer className="border-t border-border py-10">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-6 text-sm text-muted sm:flex-row sm:justify-between sm:px-8">
-          <div className="flex flex-col items-center gap-1.5 sm:items-start">
-            <div className="flex items-center gap-2.5">
-              <Image
-                src="/logo-norac.svg"
-                unoptimized
-                alt="Norac Labs"
-                width={24}
-                height={24}
-                className="h-6 w-6"
-              />
-              <p>
-                © 2026 Norac Labs. {dict.footer.rights}
-              </p>
-            </div>
-            <p className="text-xs">NORAC LABS E.I.R.L. · RUC 20616346548</p>
-            <p className="text-xs">{dict.footer.direccion}</p>
-          </div>
-          <div className="flex gap-4">
-            {profile.socials.github && (
-              <a
-                href={profile.socials.github}
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-foreground"
-              >
-                GitHub
-              </a>
-            )}
-            {profile.socials.linkedin && (
-              <a
-                href={profile.socials.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-foreground"
-              >
-                LinkedIn
-              </a>
-            )}
-          </div>
-        </div>
-      </footer>
-
-      <WhatsAppFab number={profile.whatsapp} label={dict.contact.whatsapp} />
+      <SiteFooter lang={lang} dict={dict} />
+      <WhatsAppFab number={company.whatsapp} label={dict.contact.whatsapp} />
     </>
   );
 }

@@ -2,14 +2,22 @@
 
 import { useState } from "react";
 import type { Locale } from "@/dictionaries";
-import { faqs } from "@/data/content";
+import { faqs as defaultFaqs } from "@/data/content";
 
-export function Faq({ lang }: { lang: Locale }) {
+type FaqItem = { q: Record<Locale, string>; a: Record<Locale, string> };
+
+export function Faq({
+  lang,
+  items = defaultFaqs,
+}: {
+  lang: Locale;
+  items?: FaqItem[];
+}) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
     <div className="mt-10 space-y-3">
-      {faqs.map((item, i) => {
+      {items.map((item, i) => {
         const isOpen = open === i;
         return (
           <div

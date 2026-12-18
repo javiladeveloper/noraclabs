@@ -4,17 +4,12 @@ import type { NextRequest } from "next/server";
 const locales = ["es", "en"] as const;
 const defaultLocale = "es";
 
-function getLocale(request: NextRequest): string {
-  const accept = request.headers.get("accept-language");
-  if (accept) {
-    const preferred = accept
-      .split(",")
-      .map((part) => part.split(";")[0].trim().slice(0, 2).toLowerCase());
-    const match = preferred.find((lang) =>
-      locales.includes(lang as (typeof locales)[number]),
-    );
-    if (match) return match;
-  }
+/**
+ * Siempre a español (2026-12-16). Antes se elegía por Accept-Language y el robot
+ * de Google, que llega en inglés, indexaba /en: en Perú salía la versión en
+ * inglés. La versión en inglés sigue disponible desde el selector de idioma.
+ */
+function getLocale(): string {
   return defaultLocale;
 }
 
@@ -28,7 +23,7 @@ export function proxy(request: NextRequest) {
 
   if (pathnameHasLocale) return;
 
-  const locale = getLocale(request);
+  const locale = getLocale();
   request.nextUrl.pathname = `/${locale}${pathname}`;
   return NextResponse.redirect(request.nextUrl);
 }

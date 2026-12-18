@@ -16,9 +16,40 @@ export type Project = {
   icon: string;
   /** Accent color used in the card. */
   accent: string;
+  /**
+   * VITRINA de la empresa (2026-12-16): solo los productos con clientes y en
+   * producción van en la home. Los demás (pausados o experimentales) viven en
+   * /fundador como «otros proyectos»: mostrarlos junto a Sania diluye el foco.
+   */
+  showcase: boolean;
+  /** Para quién es, en dos o tres palabras (chip de la vitrina). */
+  audience: Localized;
 };
 
 export const projects: Project[] = [
+  {
+    slug: "sania",
+    name: "Sania",
+    year: "2024",
+    tagline: {
+      es: "Gestión de clínicas con un agente que agenda por WhatsApp.",
+      en: "Clinic management with an agent that books over WhatsApp.",
+    },
+    description: {
+      es: "Agenda, historia clínica, cobros, caja y reportes en un solo lugar, en la web y en la app del equipo (Android y iPhone). Sani, su agente con IA, responde a los pacientes por WhatsApp, Instagram y Facebook y agenda citas de día y de noche. Más de 80 clínicas ya trabajan con Sania.",
+      en: "Scheduling, clinical records, payments, cash register and reports in one place, on the web and in the staff app (Android and iPhone). Sani, its AI agent, answers patients on WhatsApp, Instagram and Facebook and books appointments day and night. More than 80 clinics already run on Sania.",
+    },
+    role: {
+      es: "Fundador y desarrollador principal",
+      en: "Founder & lead developer",
+    },
+    tech: ["Next.js", "Kotlin Multiplatform", "IA", "WhatsApp API"],
+    url: "https://www.saniape.com/",
+    icon: "/icon-sania.png",
+    accent: "#6366f1",
+    showcase: true,
+    audience: { es: "Clínicas y consultorios", en: "Clinics" },
+  },
   {
     slug: "fitcore",
     name: "FitCore",
@@ -39,27 +70,8 @@ export const projects: Project[] = [
     url: "https://fitcorecenter.com/",
     icon: "/icon-fitcore.png",
     accent: "#FF6B35",
-  },
-  {
-    slug: "sania",
-    name: "Sania",
-    year: "2024",
-    tagline: {
-      es: "Gestión clínica con asistente IA por WhatsApp.",
-      en: "Clinic management with an AI WhatsApp assistant.",
-    },
-    description: {
-      es: "Ordena la clínica o consultorio: agenda, fichas de tratamiento, caja y comisiones automáticas, con app Android para el equipo, portal del paciente y Sani, un agente con IA que agenda citas reales por WhatsApp.",
-      en: "Runs the clinic end to end: scheduling, treatment records, cash flow and automatic commissions, with an Android app for staff, a patient portal and Sani, an AI agent that books real appointments over WhatsApp.",
-    },
-    role: {
-      es: "Fundador y desarrollador principal",
-      en: "Founder & lead developer",
-    },
-    tech: ["Kotlin Multiplatform", "Compose", "AI", "Firebase"],
-    url: "https://www.saniape.com/",
-    icon: "/icon-sania.png",
-    accent: "#14b8a6",
+    showcase: true,
+    audience: { es: "Gimnasios", en: "Gyms" },
   },
   {
     slug: "leadai",
@@ -81,6 +93,8 @@ export const projects: Project[] = [
     url: "https://leadai-pe.com/",
     icon: "/icon-leadai.svg",
     accent: "#0FB68B",
+    showcase: true,
+    audience: { es: "Restaurantes y servicios", en: "Restaurants & services" },
   },
   {
     slug: "wappido",
@@ -102,6 +116,8 @@ export const projects: Project[] = [
     url: "https://wappido.com/",
     icon: "/icon-wappido.png",
     accent: "#E8503A",
+    showcase: false,
+    audience: { es: "Restaurantes", en: "Restaurants" },
   },
   {
     slug: "niami-niami",
@@ -122,6 +138,8 @@ export const projects: Project[] = [
     tech: ["Kotlin Multiplatform", "Compose", "Android"],
     icon: "/icon-niami.png",
     accent: "#ea580c",
+    showcase: false,
+    audience: { es: "Comensales", en: "Diners" },
   },
   {
     slug: "facnow",
@@ -142,6 +160,8 @@ export const projects: Project[] = [
     tech: ["TypeScript", "Next.js", "Node.js", "SUNAT"],
     icon: "/icon-facnow.png",
     accent: "#8b5cf6",
+    showcase: true,
+    audience: { es: "Negocios que facturan", en: "Businesses that invoice" },
   },
   {
     slug: "light-drive",
@@ -163,6 +183,8 @@ export const projects: Project[] = [
     url: "https://play.google.com/store/apps/details?id=pe.leadai.rider",
     icon: "/icon-lightdrive.png",
     accent: "#eab308",
+    showcase: false,
+    audience: { es: "Movilidad en Tacna", en: "Mobility in Tacna" },
   },
   {
     slug: "ciudadano-alerta",
@@ -184,6 +206,8 @@ export const projects: Project[] = [
     url: "https://www.ciudadanoalerta.com/",
     icon: "/icon-ciudadano-alerta.png",
     accent: "#ef4444",
+    showcase: false,
+    audience: { es: "Comunidades", en: "Communities" },
   },
   {
     slug: "helpet",
@@ -205,6 +229,8 @@ export const projects: Project[] = [
     url: "https://help-pet.com/",
     icon: "/icon-helpet.png",
     accent: "#f59e0b",
+    showcase: false,
+    audience: { es: "Dueños de mascotas", en: "Pet owners" },
   },
   {
     slug: "maxfind",
@@ -226,5 +252,7 @@ export const projects: Project[] = [
     url: "https://maxfind.app/",
     icon: "/icon-maxfind.png",
     accent: "#6366f1",
+    showcase: false,
+    audience: { es: "Comercio local", en: "Local commerce" },
   },
 ];

@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import "./globals.css";
 import { getDictionary, hasLocale, locales } from "@/dictionaries";
+import { company } from "@/data/company";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,11 +29,14 @@ export async function generateMetadata({
     metadataBase: new URL("https://www.noraclabs.com"),
     title: dict.meta.title,
     description: dict.meta.description,
+    applicationName: "Norac Labs",
     openGraph: {
       title: dict.meta.title,
       description: dict.meta.description,
       images: [{ url: "/og.png", width: 1408, height: 768 }],
       type: "website",
+      siteName: "Norac Labs",
+      locale: lang === "es" ? "es_PE" : "en_US",
     },
     twitter: {
       card: "summary_large_image",
@@ -46,13 +50,14 @@ export async function generateMetadata({
 const ORGANIZACION = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Norac Labs",
-  legalName: "NORAC LABS E.I.R.L.",
-  url: "https://www.noraclabs.com",
-  logo: "https://www.noraclabs.com/logo-norac.png",
-  taxID: "20616346548",
-  email: "noraclabspe@gmail.com",
-  telephone: "+51 940 202 780",
+  name: company.name,
+  legalName: company.legalName,
+  url: company.url,
+  logo: `${company.url}/logo-norac.png`,
+  taxID: company.ruc,
+  email: company.email,
+  telephone: company.phone,
+  slogan: "Software que atiende por ti",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Cal. José Olaya 110, Urb. Bolognesi",
@@ -61,6 +66,10 @@ const ORGANIZACION = {
   },
   founder: { "@type": "Person", name: "Jonathan Joan Avila Huamolle" },
   foundingDate: "2026-08-11",
+  brand: ["Sania", "FitCore", "LeadAI", "FacNow"].map((name) => ({
+    "@type": "Brand",
+    name,
+  })),
 };
 
 export default async function RootLayout({
