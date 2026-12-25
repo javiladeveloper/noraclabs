@@ -66,7 +66,7 @@ const ORGANIZACION = {
   },
   founder: { "@type": "Person", name: "Jonathan Joan Avila Huamolle" },
   foundingDate: "2026-08-11",
-  brand: ["Sania", "FitCore", "LeadAI", "FacNow"].map((name) => ({
+  brand: ["Sania", "FitCore", "LeadAI", "FacNow", "StockNow"].map((name) => ({
     "@type": "Brand",
     name,
   })),

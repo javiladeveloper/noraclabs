@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Norac Labs — AI software that answers your WhatsApp | Peru",
-    "description": "Norac Labs E.I.R.L. (Tax ID / RUC 20616346548) is a Peruvian software company based in Tacna. We build Sania, FitCore, LeadAI and FacNow: business systems with an AI agent that answers WhatsApp and human support. We also build custom software.",
+    "description": "Norac Labs E.I.R.L. (Tax ID / RUC 20616346548) is a Peruvian software company based in Tacna. We build Sania, FitCore, LeadAI, FacNow and StockNow: business systems with an AI agent that answers WhatsApp and human support. We also build custom software.",
     "founderTitle": "Jonathan Avila — Founder of Norac Labs",
     "founderDescription": "Jonathan Avila, founder of Norac Labs: software engineer with 14+ years of experience in backend, applied AI and digital products."
   },
@@ -16,7 +16,7 @@
   "hero": {
     "empresa": "NORAC LABS E.I.R.L. · Peruvian software company · Tacna",
     "title": "Software that serves your customers for you.",
-    "tagline": "We build systems for clinics, gyms, restaurants and businesses in Peru. Each one ships with an AI agent that answers your WhatsApp day and night, and a team of people who stay with you.",
+    "tagline": "We build systems for clinics, gyms, restaurants, stores and businesses in Peru. Each one ships with an AI agent that answers your WhatsApp day and night, and a team of people who stay with you.",
     "ctaProducts": "See products",
     "ctaContact": "Let's talk",
     "orbitCta": "See product"

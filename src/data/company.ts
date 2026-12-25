@@ -33,7 +33,7 @@ export const companyMetrics: CompanyMetric[] = [
     label: { es: "clínicas trabajan con Sania", en: "clinics run on Sania" },
   },
   {
-    value: "4",
+    value: "5",
     label: { es: "productos propios en producción", en: "own products in production" },
   },
   {
@@ -95,8 +95,8 @@ export const companyFaqs: CompanyFaq[] = [
   {
     q: { es: "¿Qué hace Norac Labs?", en: "What does Norac Labs do?" },
     a: {
-      es: "Somos una empresa peruana de software. Creamos y operamos nuestros propios productos —Sania, FitCore, LeadAI y FacNow— y también desarrollamos software a medida.",
-      en: "We're a Peruvian software company. We build and run our own products — Sania, FitCore, LeadAI and FacNow — and we also build custom software.",
+      es: "Somos una empresa peruana de software. Creamos y operamos nuestros propios productos —Sania, FitCore, LeadAI, FacNow y StockNow— y también desarrollamos software a medida.",
+      en: "We're a Peruvian software company. We build and run our own products — Sania, FitCore, LeadAI, FacNow and StockNow — and we also build custom software.",
     },
   },
   {

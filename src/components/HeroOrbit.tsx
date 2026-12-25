@@ -39,6 +39,15 @@ const SLOTS_4 = [
   { left: "52%", top: "68%", depth: 1, dur: "7.5s", delay: "-4s", tilt: "-1.5deg" },
 ];
 
+/** Con 5 productos (2026-12-25, entra StockNow): pentágono alrededor del logo. */
+const SLOTS_5 = [
+  { left: "2%", top: "4%", depth: 0.9, dur: "7s", delay: "0s", tilt: "-2deg" },
+  { left: "54%", top: "0%", depth: 0.7, dur: "8.5s", delay: "-2s", tilt: "2deg" },
+  { left: "0%", top: "40%", depth: 0.8, dur: "8s", delay: "-3s", tilt: "1.5deg" },
+  { left: "58%", top: "42%", depth: 0.75, dur: "9s", delay: "-1s", tilt: "-1.5deg" },
+  { left: "26%", top: "80%", depth: 1, dur: "7.5s", delay: "-4s", tilt: "-1deg" },
+];
+
 /**
  * The product ecosystem floating as glowing cards that drift idly and lean
  * toward the cursor. Clicking a card opens a detail panel with its stat.
@@ -52,7 +61,8 @@ export function HeroOrbit({
   /** Logo al centro de la órbita (la marca madre). */
   hub?: { src: string; alt: string };
 }) {
-  const slots = products.length <= 4 ? SLOTS_4 : SLOTS;
+  const slots =
+    products.length <= 4 ? SLOTS_4 : products.length === 5 ? SLOTS_5 : SLOTS;
   const wrapRefs = useRef<(HTMLDivElement | null)[]>([]);
   const [selected, setSelected] = useState<number | null>(null);
 

@@ -164,6 +164,29 @@ export const projects: Project[] = [
     audience: { es: "Negocios que facturan", en: "Businesses that invoice" },
   },
   {
+    slug: "stocknow",
+    name: "StockNow",
+    year: "2026",
+    tagline: {
+      es: "Inventario para tu tienda, conectado a tu facturación.",
+      en: "Inventory for your store, connected to your invoicing.",
+    },
+    description: {
+      es: "Para tiendas con mucha variedad, como celulares, accesorios y electrónica. Cuentas escaneando con lector o con la cámara del celular, cargas la factura del proveedor desde su XML sin tipear, controlas IMEI y garantías, y te avisa antes de que algo se acabe. Ya lo usa una tienda de celulares y tecnología.",
+      en: "For stores with a wide range of products, like phones, accessories and electronics. Count by scanning with a reader or your phone camera, load supplier invoices from their XML without typing, track IMEI and warranties, and get warned before anything runs out. Already in use at a phone and tech store.",
+    },
+    role: {
+      es: "Fundador y desarrollador",
+      en: "Founder & developer",
+    },
+    tech: ["Next.js", "FastAPI", "Android", "SUNAT"],
+    url: "https://stocknowpe.com/",
+    icon: "/icon-stocknow.png",
+    accent: "#818cf8",
+    showcase: true,
+    audience: { es: "Tiendas", en: "Retail stores" },
+  },
+  {
     slug: "light-drive",
     name: "Light Drive",
     year: "2026",

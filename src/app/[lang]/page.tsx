@@ -276,7 +276,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </Reveal>
           )}
 
-          <div className="mt-6 grid gap-6 md:grid-cols-3">
+          <div
+            className={`mt-6 grid gap-6 ${rest.length % 2 === 0 ? "md:grid-cols-2" : "md:grid-cols-3"}`}
+          >
             {rest.map((project, i) => (
               <Reveal
                 key={project.slug}
