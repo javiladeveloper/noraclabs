@@ -13,6 +13,7 @@ import {
   desarrolloStack,
   desarrolloTexto as t,
 } from "@/data/desarrollo";
+import { servicioPorSlug } from "@/data/servicios";
 import { Navbar } from "@/components/Navbar";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { Reveal } from "@/components/Reveal";
@@ -184,6 +185,14 @@ export default async function DesarrolloDeSoftware({
                   <div>
                     <h3 className="font-semibold">{s.title[lang]}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-muted">{s.body[lang]}</p>
+                    {s.pagina && (
+                      <a
+                        href={`/${lang}/${s.pagina}`}
+                        className="mt-3 inline-block text-sm font-medium text-accent hover:underline"
+                      >
+                        {servicioPorSlug(s.pagina)?.corto[lang]}
+                      </a>
+                    )}
                   </div>
                 </div>
               </Reveal>

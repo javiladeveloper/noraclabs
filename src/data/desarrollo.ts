@@ -82,6 +82,8 @@ export type DesarrolloServicio = {
   icon: "architecture" | "ai" | "cloud" | "data";
   title: Localized;
   body: Localized;
+  /** Página propia del servicio (slug de `data/servicios.ts`), si la tiene. */
+  pagina?: string;
 };
 
 /** Lo que hacemos, dicho en corto y a la vista (pedido de Jonathan, 2026-12-25). */
@@ -108,6 +110,7 @@ export const desarrolloServicios: DesarrolloServicio[] = [
   },
   {
     icon: "cloud",
+    pagina: "tienda-online",
     title: { es: "Páginas web y tiendas online", en: "Websites and online stores" },
     body: {
       es: "Páginas web rápidas y bien posicionadas en Google, y tiendas online conectadas a tu inventario para que lo que se vende en la web descuente el stock real.",
@@ -124,6 +127,7 @@ export const desarrolloServicios: DesarrolloServicio[] = [
   },
   {
     icon: "ai",
+    pagina: "chatbot-para-whatsapp",
     title: { es: "Chatbots para WhatsApp, Instagram y Facebook", en: "Chatbots for WhatsApp, Instagram and Facebook" },
     body: {
       es: "Un chatbot que atiende a tus clientes a cualquier hora: responde lo que preguntan, muestra tu catálogo o tu carta, toma pedidos y agenda citas, y le pasa la conversación a una persona cuando hace falta.",

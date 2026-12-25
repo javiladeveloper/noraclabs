@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Dictionary, Locale } from "@/dictionaries";
 import { company } from "@/data/company";
 import { projects } from "@/data/projects";
+import { servicios } from "@/data/servicios";
 
 /** Pie de página de la empresa: razón social, RUC, dirección y productos. */
 export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
@@ -9,7 +10,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
 
   return (
     <footer className="border-t border-border py-12">
-      <div className="mx-auto grid max-w-6xl gap-10 px-6 text-sm text-muted sm:grid-cols-[1.4fr_1fr_1fr] sm:px-8">
+      <div className="mx-auto grid max-w-6xl gap-10 px-6 text-sm text-muted sm:grid-cols-2 sm:px-8 lg:grid-cols-[1.4fr_1fr_1.2fr_1fr]">
         <div className="flex flex-col gap-2">
           <div className="flex items-center gap-2.5">
             <Image
@@ -53,6 +54,31 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           </ul>
         </div>
 
+        {/* Enlaces a cada servicio desde todas las páginas (2026-12-25, SEO). */}
+        <div>
+          <p className="font-semibold text-foreground">{lang === "es" ? "Servicios" : "Services"}</p>
+          <ul className="mt-3 space-y-2">
+            <li>
+              <a
+                href={`/${lang}/desarrollo-de-software`}
+                className="transition-colors hover:text-foreground"
+              >
+                {dict.nav.custom}
+              </a>
+            </li>
+            {servicios.map((s) => (
+              <li key={s.slug}>
+                <a
+                  href={`/${lang}/${s.slug}`}
+                  className="transition-colors hover:text-foreground"
+                >
+                  {s.corto[lang]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         <div>
           <p className="font-semibold text-foreground">{dict.nav.contact}</p>
           <ul className="mt-3 space-y-2">
@@ -90,14 +116,6 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
                 className="transition-colors hover:text-foreground"
               >
                 LinkedIn
-              </a>
-            </li>
-            <li>
-              <a
-                href={`/${lang}/desarrollo-de-software`}
-                className="transition-colors hover:text-foreground"
-              >
-                {dict.nav.custom}
               </a>
             </li>
             <li>
