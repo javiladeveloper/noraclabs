@@ -43,10 +43,10 @@ export type Service = {
 export const services: Service[] = [
   {
     icon: "ai",
-    title: { es: "Automatización con IA", en: "AI automation" },
+    title: { es: "Chatbots y agentes de IA", en: "Chatbots & AI agents" },
     body: {
-      es: "Automatizamos tareas repetitivas y respuestas a clientes con inteligencia artificial, para que tu equipo dedique su tiempo a lo importante.",
-      en: "We automate repetitive tasks and customer replies with AI, so your team can spend time on what matters.",
+      es: "Chatbots y agentes con inteligencia artificial que atienden tu WhatsApp, Instagram y Facebook, y automatizan tareas repetitivas para que tu equipo dedique su tiempo a lo importante.",
+      en: "Chatbots and AI agents that answer your WhatsApp, Instagram and Facebook, and automate repetitive tasks so your team can spend time on what matters.",
     },
   },
   {

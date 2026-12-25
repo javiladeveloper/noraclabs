@@ -354,6 +354,14 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               </Reveal>
             ))}
           </div>
+          <Reveal>
+            <a
+              href={`/${lang}/desarrollo-de-software`}
+              className="mt-8 inline-flex rounded-full border border-border px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent"
+            >
+              {dict.custom.cta} →
+            </a>
+          </Reveal>
 
           <Reveal>
             <h3 className="mt-16 text-lg font-semibold">{dict.custom.stepsTitle}</h3>

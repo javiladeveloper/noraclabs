@@ -1,20 +1,20 @@
 {
   "meta": {
-    "title": "Norac Labs — Software con IA que atiende tu WhatsApp | Perú",
-    "description": "Norac Labs E.I.R.L. (RUC 20616346548) es una empresa peruana de software con sede en Tacna. Creamos Sania, FitCore, LeadAI, FacNow y StockNow: sistemas para negocios con un agente de IA que atiende WhatsApp y soporte humano. También desarrollamos software a medida.",
+    "title": "Norac Labs | Empresa de desarrollo de software en Perú",
+    "description": "Empresa de desarrollo de software en Tacna, Perú: software a medida, páginas web, apps, chatbots para WhatsApp y agentes de IA. Creadores de Sania, LeadAI y más.",
     "founderTitle": "Jonathan Avila — Fundador de Norac Labs",
     "founderDescription": "Jonathan Avila, fundador de Norac Labs: ingeniero de software con más de 14 años de experiencia en backend, IA aplicada y productos digitales."
   },
   "nav": {
     "products": "Productos",
     "why": "Por qué nosotros",
-    "custom": "A medida",
+    "custom": "Desarrollo a medida",
     "founder": "Fundador",
     "contact": "Contacto",
     "resume": "Descargar CV"
   },
   "hero": {
-    "empresa": "NORAC LABS E.I.R.L. · Empresa peruana de software · Tacna",
+    "empresa": "NORAC LABS E.I.R.L. · Empresa de desarrollo de software · Tacna, Perú",
     "title": "Software que atiende por ti.",
     "tagline": "Creamos sistemas para clínicas, gimnasios, restaurantes, tiendas y negocios del Perú. Cada uno trae un agente de IA que responde tu WhatsApp de día y de noche, y un equipo de personas que te acompaña.",
     "ctaProducts": "Ver productos",
@@ -42,10 +42,11 @@
     "subtitle": "Tecnología que trabaja, y personas que responden"
   },
   "custom": {
-    "title": "Software a medida",
-    "subtitle": "¿Tu negocio necesita algo propio? También lo construimos",
-    "body": "Si ninguno de nuestros productos encaja, diseñamos y construimos tu sistema con la misma experiencia y el mismo soporte.",
-    "stepsTitle": "Cómo trabajamos"
+    "title": "Desarrollo de software a medida",
+    "subtitle": "Software a medida, páginas web, chatbots y agentes de IA",
+    "body": "Si ninguno de nuestros productos encaja, diseñamos y construimos lo que tu negocio necesita: un sistema propio, tu página web o tienda online, una app, o un chatbot con IA para tu WhatsApp. Con la misma experiencia y el mismo soporte.",
+    "stepsTitle": "Cómo trabajamos",
+    "cta": "Ver todo lo que desarrollamos"
   },
   "founder": {
     "title": "Quién está detrás",

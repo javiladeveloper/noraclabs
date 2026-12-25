@@ -1,20 +1,20 @@
 {
   "meta": {
-    "title": "Norac Labs — AI software that answers your WhatsApp | Peru",
-    "description": "Norac Labs E.I.R.L. (Tax ID / RUC 20616346548) is a Peruvian software company based in Tacna. We build Sania, FitCore, LeadAI, FacNow and StockNow: business systems with an AI agent that answers WhatsApp and human support. We also build custom software.",
+    "title": "Norac Labs | Software development company in Peru",
+    "description": "Software development company in Tacna, Peru: custom software, websites, apps, WhatsApp chatbots and AI agents. Makers of Sania, LeadAI and more.",
     "founderTitle": "Jonathan Avila — Founder of Norac Labs",
     "founderDescription": "Jonathan Avila, founder of Norac Labs: software engineer with 14+ years of experience in backend, applied AI and digital products."
   },
   "nav": {
     "products": "Products",
     "why": "Why us",
-    "custom": "Custom",
+    "custom": "Custom development",
     "founder": "Founder",
     "contact": "Contact",
     "resume": "Download CV"
   },
   "hero": {
-    "empresa": "NORAC LABS E.I.R.L. · Peruvian software company · Tacna",
+    "empresa": "NORAC LABS E.I.R.L. · Software development company · Tacna, Peru",
     "title": "Software that serves your customers for you.",
     "tagline": "We build systems for clinics, gyms, restaurants, stores and businesses in Peru. Each one ships with an AI agent that answers your WhatsApp day and night, and a team of people who stay with you.",
     "ctaProducts": "See products",
@@ -42,10 +42,11 @@
     "subtitle": "Technology that works, and people who answer"
   },
   "custom": {
-    "title": "Custom software",
-    "subtitle": "Need something of your own? We build that too",
-    "body": "If none of our products fits, we design and build your system with the same experience and the same support.",
-    "stepsTitle": "How we work"
+    "title": "Custom software development",
+    "subtitle": "Custom software, websites, chatbots and AI agents",
+    "body": "If none of our products fit, we design and build what your business needs: your own system, your website or online store, an app, or an AI chatbot for your WhatsApp. With the same experience and the same support.",
+    "stepsTitle": "How we work",
+    "cta": "See everything we build"
   },
   "founder": {
     "title": "Who's behind it",

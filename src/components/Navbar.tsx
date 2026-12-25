@@ -13,7 +13,7 @@ export function Navbar({
   const links = [
     { href: `/${lang}#productos`, label: dict.nav.products },
     { href: `/${lang}#por-que`, label: dict.nav.why },
-    { href: `/${lang}#a-medida`, label: dict.nav.custom },
+    { href: `/${lang}/desarrollo-de-software`, label: dict.nav.custom },
     { href: `/${lang}/fundador`, label: dict.nav.founder },
     { href: `/${lang}#contacto`, label: dict.nav.contact },
   ];

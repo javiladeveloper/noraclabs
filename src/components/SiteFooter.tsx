@@ -97,6 +97,14 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             )}
             <li>
               <a
+                href={`/${lang}/desarrollo-de-software`}
+                className="transition-colors hover:text-foreground"
+              >
+                {dict.nav.custom}
+              </a>
+            </li>
+            <li>
+              <a
                 href={`/${lang}/fundador`}
                 className="transition-colors hover:text-foreground"
               >

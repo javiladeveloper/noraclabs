@@ -49,11 +49,27 @@ export async function generateMetadata({
 
 const ORGANIZACION = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  // ProfessionalService (2026-12-25, SEO): además de organización, es un
+  // negocio que presta servicios de desarrollo de software en Tacna.
+  "@type": ["Organization", "ProfessionalService"],
   name: company.name,
+  description:
+    "Empresa de desarrollo de software en Tacna, Perú: software a medida, páginas web, tiendas online, apps Android y iPhone, chatbots para WhatsApp y agentes de IA.",
+  areaServed: { "@type": "Country", name: "Perú" },
+  knowsAbout: [
+    "Desarrollo de software a medida",
+    "Desarrollo de páginas web",
+    "Tiendas online",
+    "Desarrollo de apps Android y iOS",
+    "Chatbots para WhatsApp",
+    "Agentes de inteligencia artificial",
+    "Automatización de procesos",
+    "Facturación electrónica SUNAT",
+  ],
   legalName: company.legalName,
   url: company.url,
   logo: `${company.url}/logo-norac.png`,
+  image: `${company.url}/og.png`,
   taxID: company.ruc,
   email: company.email,
   telephone: company.phone,
