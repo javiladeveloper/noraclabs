@@ -2,7 +2,6 @@ import Image from "next/image";
 import type { Dictionary, Locale } from "@/dictionaries";
 import { company } from "@/data/company";
 import { projects } from "@/data/projects";
-import { profile } from "@/data/profile";
 
 /** Pie de página de la empresa: razón social, RUC, dirección y productos. */
 export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
@@ -83,18 +82,16 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
                 {company.email}
               </a>
             </li>
-            {profile.socials.linkedin && (
-              <li>
-                <a
-                  href={profile.socials.linkedin}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="transition-colors hover:text-foreground"
-                >
-                  LinkedIn
-                </a>
-              </li>
-            )}
+            <li>
+              <a
+                href={company.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                className="transition-colors hover:text-foreground"
+              >
+                LinkedIn
+              </a>
+            </li>
             <li>
               <a
                 href={`/${lang}/desarrollo-de-software`}

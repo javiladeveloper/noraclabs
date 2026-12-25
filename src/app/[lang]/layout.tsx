@@ -70,6 +70,8 @@ const ORGANIZACION = {
   url: company.url,
   logo: `${company.url}/logo-norac.png`,
   image: `${company.url}/og.png`,
+  // sameAs: le dice a Google que la página de LinkedIn es de esta misma empresa.
+  sameAs: [company.linkedin],
   taxID: company.ruc,
   email: company.email,
   telephone: company.phone,

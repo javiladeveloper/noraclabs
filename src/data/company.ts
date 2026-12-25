@@ -22,6 +22,8 @@ export const company = {
   address: "Cal. José Olaya 110, Urb. Bolognesi, Tacna, Perú",
   city: { es: "Tacna, Perú", en: "Tacna, Peru" } satisfies Localized,
   url: "https://www.noraclabs.com",
+  /** Página de empresa en LinkedIn (creada 2026-12-25). El perfil personal del fundador va en /fundador. */
+  linkedin: "https://www.linkedin.com/company/noraclabs/",
 };
 
 /** Cifras de la empresa: solo lo que se puede sostener. */
