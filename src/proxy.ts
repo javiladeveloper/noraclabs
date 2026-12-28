@@ -25,7 +25,9 @@ export function proxy(request: NextRequest) {
 
   const locale = getLocale();
   request.nextUrl.pathname = `/${locale}${pathname}`;
-  return NextResponse.redirect(request.nextUrl);
+  // 308 (permanente): con la temporal, Google guardaba "/" y descartaba "/es"
+  // como duplicada, aunque la canónica es "/es" (Search Console, 2026-12-27).
+  return NextResponse.redirect(request.nextUrl, 308);
 }
 
 export const config = {
