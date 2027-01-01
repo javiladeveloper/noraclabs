@@ -5,6 +5,7 @@ import { getDictionary, hasLocale, locales } from "@/dictionaries";
 import { projects } from "@/data/projects";
 import { steps } from "@/data/content";
 import { company } from "@/data/company";
+import { disenosTexto } from "@/data/disenos";
 import { desarrolloTexto } from "@/data/desarrollo";
 import { servicioPorSlug, servicios, serviciosTexto as t } from "@/data/servicios";
 import { Navbar } from "@/components/Navbar";
@@ -154,10 +155,10 @@ export default async function PaginaServicio({ params }: PageProps<"/[lang]/[ser
               {t.ctaPrimary[lang]}
             </a>
             <a
-              href={madre}
+              href={s.slug === "paginas-web-peru" ? `/${lang}/disenos` : madre}
               className="inline-flex items-center rounded-full border border-border px-6 py-3 text-sm font-semibold transition-colors hover:border-accent"
             >
-              {t.ctaSecondary[lang]}
+              {s.slug === "paginas-web-peru" ? disenosTexto.verTodos[lang] : t.ctaSecondary[lang]}
             </a>
           </div>
         </section>

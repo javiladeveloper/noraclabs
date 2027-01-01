@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Dictionary, Locale } from "@/dictionaries";
+import { disenosTexto } from "@/data/disenos";
 import { LangSwitcher } from "./LangSwitcher";
 
 export function Navbar({
@@ -14,6 +15,7 @@ export function Navbar({
     { href: `/${lang}#productos`, label: dict.nav.products },
     { href: `/${lang}#por-que`, label: dict.nav.why },
     { href: `/${lang}/desarrollo-de-software`, label: dict.nav.custom },
+    { href: `/${lang}/disenos`, label: disenosTexto.nav[lang] },
     { href: `/${lang}/referidos`, label: dict.nav.referrals },
     { href: `/${lang}/fundador`, label: dict.nav.founder },
     { href: `/${lang}#contacto`, label: dict.nav.contact },

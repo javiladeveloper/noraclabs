@@ -1,0 +1,80 @@
+import type { Locale } from "@/dictionaries";
+
+type Localized = Record<Locale, string>;
+
+/**
+ * Diseños de muestra (2027-01-01). Los negocios son INVENTADOS y se dice en la
+ * página: nunca presentarlos como clientes. El código vive en el repo local
+ * `norac-muestras`; `publicar.py` lo copia a `public/disenos/<slug>`.
+ */
+export const disenos: {
+  slug: string;
+  marca: string;
+  rubro: Localized;
+  texto: Localized;
+  fondo: string;
+  tinta: string;
+}[] = [
+  {
+    slug: "ropa",
+    marca: "Llano",
+    rubro: { es: "Ropa", en: "Clothing" },
+    texto: {
+      es: "Tu cliente cambia el color, arma su pedido por tallas y lo manda a tu WhatsApp con el total.",
+      en: "Your customer changes the color, builds an order by size and sends it to your WhatsApp with the total.",
+    },
+    fondo: "#ff5a2c",
+    tinta: "#16120f",
+  },
+  {
+    slug: "agroexportacion",
+    marca: "Ayllara",
+    rubro: { es: "Agroexportación", en: "Agricultural exports" },
+    texto: {
+      es: "El comprador ve qué hay en cosecha cada mes, en español o inglés, y pide su cotización.",
+      en: "Buyers see what is in season each month, in Spanish or English, and request a quote.",
+    },
+    fondo: "#22332a",
+    tinta: "#ffffff",
+  },
+  {
+    slug: "grafica",
+    marca: "Rodillo",
+    rubro: { es: "Gráfica e imprenta", en: "Print shop" },
+    texto: {
+      es: "Calcula el precio al instante y muestra el nombre del cliente puesto en un letrero de la calle.",
+      en: "It calculates the price instantly and shows the customer's name on a real street sign.",
+    },
+    fondo: "#ffdd00",
+    tinta: "#101010",
+  },
+];
+
+export const disenosTexto = {
+  nav: { es: "Diseños", en: "Designs" },
+  metaTitle: {
+    es: "Diseños de páginas web por rubro | Norac Labs",
+    en: "Website designs by industry | Norac Labs",
+  },
+  metaDescription: {
+    es: "Mira y prueba diseños de páginas web para ropa, agroexportación y gráficas. Son muestras de Norac Labs de lo que podemos hacer para tu negocio.",
+    en: "See and try website designs for clothing, agricultural exports and print shops. Samples by Norac Labs of what we can build for your business.",
+  },
+  h1: { es: "Páginas web que se mueven", en: "Websites that move" },
+  intro: {
+    es: "Entra, baja, toca los botones. Son muestras nuestras con negocios inventados, para que veas lo que podemos hacer con el tuyo.",
+    en: "Go in, scroll, press the buttons. These are our own samples with made-up businesses, so you can see what we could do with yours.",
+  },
+  probar: { es: "Probar la página de", en: "Try the page for" },
+  cierreTitulo: { es: "¿Y la de tu negocio?", en: "And yours?" },
+  cierreTexto: {
+    es: "Cuéntanos qué vendes y te decimos qué haríamos.",
+    en: "Tell us what you sell and we'll tell you what we would build.",
+  },
+  cta: { es: "Hablar por WhatsApp", en: "Chat on WhatsApp" },
+  whatsappText: {
+    es: "Hola, vi los diseños de páginas web y quiero uno para mi negocio.",
+    en: "Hi, I saw the website designs and I'd like one for my business.",
+  },
+  verTodos: { es: "Ver diseños de muestra", en: "See sample designs" },
+} satisfies Record<string, Localized>;

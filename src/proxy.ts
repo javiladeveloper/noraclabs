@@ -21,7 +21,8 @@ export function proxy(request: NextRequest) {
       pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`,
   );
 
-  if (pathnameHasLocale) return;
+  // /disenos/<rubro> es una muestra en HTML, sin idioma; /disenos sí va a /es/disenos.
+  if (pathnameHasLocale || pathname.startsWith("/disenos/")) return;
 
   const locale = getLocale();
   request.nextUrl.pathname = `/${locale}${pathname}`;

@@ -1,0 +1,27 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden}
+img{max-width:100%;display:block}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #2b6fff;outline-offset:3px}
+.nl-barra{background:#14121f;color:#fff;font:500 14px/1.35 system-ui,sans-serif;display:flex;gap:10px 18px;align-items:center;justify-content:center;padding:9px 16px;text-align:left}
+.nl-barra a{color:#14121f;background:#fff;border-radius:99px;padding:7px 14px;text-decoration:none;font-weight:700;white-space:nowrap}
+.nl-aviso{border:0;padding:0;border-radius:18px;max-width:430px;width:calc(100% - 32px);color:#14121f;font:400 16px/1.5 system-ui,sans-serif;background:#fff}
+.nl-aviso::backdrop{background:rgba(15,14,24,.6)}
+.nl-aviso div{padding:24px}
+.nl-aviso h2{margin:0 0 6px;font-size:20px;line-height:1.25}
+.nl-aviso p{margin:0 0 14px}
+.nl-chat{background:#dcf7c8;border-radius:14px 14px 3px 14px;padding:12px 14px;white-space:pre-line;margin:0 0 18px 24px;font-size:15px;overflow-wrap:anywhere}
+.nl-aviso a,.nl-aviso button{display:block;width:100%;text-align:center;padding:13px;border-radius:12px;font-weight:700;text-decoration:none;border:0}
+.nl-aviso a{background:#4f46e5;color:#fff}
+.nl-aviso button{background:none;margin-top:4px;color:#4a4860}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+/* Movimiento */
+.nl-aviso{opacity:1;transform:none;transition:opacity .25s,transform .35s cubic-bezier(.32,.72,0,1)}
+@starting-style{.nl-aviso[open]{opacity:0;transform:translateY(40px) scale(.96)}}
+.pal{display:inline-block;overflow:clip;overflow-clip-margin:.18em;vertical-align:top}.pal>span{display:inline-block;will-change:transform}
+.fondo{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+button,.b{transition:transform .16s cubic-bezier(.23,1,.32,1)}button:active,.b:active{transform:scale(.96)}
+
+.nl-barra .nl-casa{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.nl-barra .nl-casa:focus-visible{outline:2px solid #fff}

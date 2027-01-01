@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Dictionary, Locale } from "@/dictionaries";
 import { company } from "@/data/company";
 import { projects } from "@/data/projects";
+import { disenosTexto } from "@/data/disenos";
 import { servicios } from "@/data/servicios";
 
 /** Pie de página de la empresa: razón social, RUC, dirección y productos. */
@@ -85,6 +86,11 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
                 </a>
               </li>
             ))}
+            <li>
+              <a href={`/${lang}/disenos`} className="transition-colors hover:text-foreground">
+                {disenosTexto.verTodos[lang]}
+              </a>
+            </li>
           </ul>
         </div>
 
