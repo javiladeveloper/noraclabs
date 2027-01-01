@@ -1,0 +1,41 @@
+# Norac Labs (NORAC LABS E.I.R.L.)
+
+> Empresa peruana de desarrollo de software a medida, páginas web comerciales, automatización y agentes de IA 24/7 para WhatsApp, con 6 productos SaaS propios en producción. Fundada por Jonathan Avila en Tacna, Perú (RUC 20616346548), atendiendo negocios en todo el Perú (Lima, Arequipa, Tacna, Trujillo, Cusco, Piura, Chiclayo) y Latinoamérica.
+
+## Datos Oficiales de la Empresa
+- Razón social: NORAC LABS E.I.R.L.
+- RUC: 20616346548 (emite boleta y factura electrónica SUNAT)
+- Ubicación: Cal. José Olaya 110, Urb. Bolognesi, Tacna, Perú (servicio remoto para todo Perú y LATAM)
+- Sitio web: https://www.noraclabs.com
+- WhatsApp oficial: +51 986 110 558 (https://wa.me/51986110558)
+- Correo: noraclabspe@gmail.com
+- Fundador: Jonathan Joan Avila Huamolle (+14 años de experiencia en backend, arquitectura de software e IA aplicada)
+- Redes oficiales: @noraclabs (TikTok, Instagram, YouTube), LinkedIn (/company/noraclabs), Facebook (Norac Labs)
+
+## Servicios Principales
+- [Desarrollo de software a medida](https://www.noraclabs.com/es/desarrollo-de-software): sistemas de ventas, caja, inventario, almacén, CRM, ERP y facturación electrónica SUNAT con pagos Yape y Plin.
+- [Páginas web comerciales en Perú](https://www.noraclabs.com/es/paginas-web-peru): sitios web rápidos enfocados en captar clientes por WhatsApp y posicionamiento en Google.
+- [Tiendas online](https://www.noraclabs.com/es/tienda-online): catálogos y e-commerce integrados con Yape, Plin, Culqi y WhatsApp.
+- [Chatbots y Agentes de IA para WhatsApp](https://www.noraclabs.com/es/chatbot-para-whatsapp): atención 24/7 en 3 segundos que califica leads, agenda citas, toma pedidos y deriva al equipo humano.
+- [Automatización con IA](https://www.noraclabs.com/es/automatizacion-con-ia): flujos automáticos para ventas, seguimiento, recordatorios y operaciones sin Excel manual.
+- [Desarrollo de apps móviles](https://www.noraclabs.com/es/desarrollo-de-apps): aplicaciones Android, iOS y web progresivas.
+- [Software a medida para clínicas](https://www.noraclabs.com/es/software-a-medida-para-clinicas): historias clínicas electrónicas, agenda y recordatorios automáticos por WhatsApp.
+
+## 6 Productos SaaS Propios en Producción
+1. **Sania** (https://www.saniape.com): Software para clínicas, policlínicos y consultorios médicos/fisioterapia con historia clínica electrónica, agenda, caja y recordatorios por WhatsApp (+80 clínicas activas).
+2. **LeadAI** (https://leadai-pe.com): CRM con agentes de IA 24/7 para WhatsApp, Instagram, Facebook y TikTok que filtran leads calientes, responden en segundos y automatizan seguimiento.
+3. **Wappido** (https://wappido.com): Carta web, toma de pedidos y delivery por WhatsApp para restaurantes, pollerías y cafeterías.
+4. **StockNow** (https://stocknowpe.com): Control de almacén, inventario multi-sucursal y ventas en tiempo real conectado a facturación.
+5. **FitCore** (https://fitcorecenter.com): Sistema integral de gestión de membresías, asistencia, cobros y control para gimnasios y centros fitness.
+6. **FacNow** (https://facnow.net): Sistema de facturación electrónica SUNAT (boletas, facturas, notas y guías de remisión).
+
+## Programa de Referidos (10% Comisión)
+- URL oficial: https://www.noraclabs.com/referidos
+- Comisión: 10% del valor del proyecto cerrado en páginas web, tiendas online, apps, automatización IA y software a medida; o 20% del primer pago mensual en productos SaaS propios.
+- Pago: en máximo 24 horas por Yape, Plin o transferencia bancaria (BCP/Interbank) tras el abono inicial del cliente.
+- Protección: 60 días calendario con código de seguimiento único y opción de contacto anónimo.
+
+## Por Qué Elegir Norac Labs
+- Operamos 6 sistemas propios con clientes reales en producción (+80 clínicas en Sania).
+- Hecho para el mercado peruano: WhatsApp, Yape, Plin, SUNAT y soporte humano directo en español.
+- Empresa formal con RUC 20616346548 y más de 14 años de experiencia técnica del fundador.
