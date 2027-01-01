@@ -158,6 +158,7 @@ export const projects: Project[] = [
       en: "Founder & developer",
     },
     tech: ["TypeScript", "Next.js", "Node.js", "SUNAT"],
+    url: "https://facnow.net/",
     icon: "/icon-facnow.png",
     accent: "#8b5cf6",
     showcase: true,

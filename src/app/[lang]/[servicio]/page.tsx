@@ -40,12 +40,19 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      url: `/${lang}/${s.slug}`,
       title: s.metaTitle[lang],
       description: s.metaDescription[lang],
       images: [{ url: "/og.png", width: 1408, height: 768 }],
       type: "website",
       siteName: "Norac Labs",
       locale: lang === "es" ? "es_PE" : "en_US",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: s.metaTitle[lang],
+      description: s.metaDescription[lang],
+      images: ["/og.png"],
     },
   };
 }
@@ -72,11 +79,15 @@ export default async function PaginaServicio({ params }: PageProps<"/[lang]/[ser
       url,
       provider: {
         "@type": "Organization",
+        "@id": `${company.url}/#organization`,
         name: company.name,
         legalName: company.legalName,
         url: company.url,
       },
-      areaServed: { "@type": "Country", name: lang === "es" ? "Perú" : "Peru" },
+      areaServed: [
+        { "@type": "Country", name: lang === "es" ? "Perú" : "Peru" },
+        ...company.serviceCities.map((city) => ({ "@type": "City", name: city })),
+      ],
     },
     {
       "@context": "https://schema.org",

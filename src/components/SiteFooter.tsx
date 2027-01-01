@@ -6,7 +6,16 @@ import { servicios } from "@/data/servicios";
 
 /** Pie de página de la empresa: razón social, RUC, dirección y productos. */
 export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
-  const showcase = projects.filter((p) => p.showcase);
+  const footerProducts = projects.filter(
+    (p) => p.showcase || p.slug === "wappido",
+  );
+  const socialLinks = [
+    { label: "LinkedIn", href: company.socials.linkedin },
+    { label: "Facebook", href: company.socials.facebook },
+    { label: "Instagram", href: company.socials.instagram },
+    { label: "TikTok", href: company.socials.tiktok },
+    { label: "YouTube", href: company.socials.youtube },
+  ];
 
   return (
     <footer className="border-t border-border py-12">
@@ -28,14 +37,14 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           </p>
           <p className="text-xs">{company.address}</p>
           <p className="mt-2 text-xs">
-            © 2026 {company.name}. {dict.footer.rights}
+            © 2027 {company.name}. {dict.footer.rights}
           </p>
         </div>
 
         <div>
           <p className="font-semibold text-foreground">{dict.footer.products}</p>
           <ul className="mt-3 space-y-2">
-            {showcase.map((p) => (
+            {footerProducts.map((p) => (
               <li key={p.slug}>
                 {p.url ? (
                   <a
@@ -110,21 +119,26 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             </li>
             <li>
               <a
-                href={company.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-foreground"
-              >
-                LinkedIn
-              </a>
-            </li>
-            <li>
-              <a
                 href={`/${lang}/fundador`}
                 className="transition-colors hover:text-foreground"
               >
                 {dict.nav.founder}
               </a>
+            </li>
+            <li className="pt-2">
+              <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
+                {socialLinks.map((s) => (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="transition-colors hover:text-foreground"
+                  >
+                    {s.label}
+                  </a>
+                ))}
+              </div>
             </li>
           </ul>
         </div>

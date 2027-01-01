@@ -3,7 +3,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, locales } from "@/dictionaries";
 import { projects } from "@/data/projects";
-import { profile, experience } from "@/data/profile";
+import { profile, experience, skills } from "@/data/profile";
+import { company } from "@/data/company";
 import { metrics } from "@/data/highlights";
 import { Navbar } from "@/components/Navbar";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -30,10 +31,19 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      url: `/${lang}/fundador`,
       title: dict.meta.founderTitle,
       description: dict.meta.founderDescription,
       images: [{ url: "/og.png", width: 1408, height: 768 }],
       type: "profile",
+      siteName: "Norac Labs",
+      locale: lang === "es" ? "es_PE" : "en_US",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.meta.founderTitle,
+      description: dict.meta.founderDescription,
+      images: ["/og.png"],
     },
   };
 }
@@ -51,11 +61,47 @@ export default async function Fundador({
   const f = dict.founder;
   const resume = profile.resume[lang];
   const others = projects.filter((p) => !p.showcase);
+  const url = `${company.url}/${lang}/fundador`;
+  const personJsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": `${company.url}/es/fundador#person`,
+      name: profile.fullName,
+      alternateName: profile.name,
+      jobTitle: f.role,
+      description: dict.meta.founderDescription,
+      url,
+      image: `${company.url}/portrait.png`,
+      email: profile.email,
+      nationality: profile.nationality[lang],
+      knowsAbout: skills,
+      worksFor: {
+        "@type": "Organization",
+        "@id": `${company.url}/#organization`,
+        name: company.name,
+        url: company.url,
+      },
+      sameAs: [profile.socials.linkedin, profile.socials.github].filter(Boolean),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: company.name, item: `${company.url}/${lang}` },
+        { "@type": "ListItem", position: 2, name: dict.nav.founder, item: url },
+      ],
+    },
+  ];
 
   return (
     <>
       <ScrollProgress />
       <Navbar lang={lang} dict={dict} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+      />
 
       <main className="mx-auto max-w-6xl px-6 sm:px-8">
         {/* Presentación */}

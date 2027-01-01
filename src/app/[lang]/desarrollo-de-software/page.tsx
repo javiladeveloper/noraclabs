@@ -41,12 +41,19 @@ export async function generateMetadata({
       },
     },
     openGraph: {
+      url: `/${lang}${RUTA}`,
       title: desarrolloMeta.title[lang],
       description: desarrolloMeta.description[lang],
       images: [{ url: "/og.png", width: 1408, height: 768 }],
       type: "website",
       siteName: "Norac Labs",
       locale: lang === "es" ? "es_PE" : "en_US",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: desarrolloMeta.title[lang],
+      description: desarrolloMeta.description[lang],
+      images: ["/og.png"],
     },
   };
 }
@@ -76,11 +83,15 @@ export default async function DesarrolloDeSoftware({
       url,
       provider: {
         "@type": "Organization",
+        "@id": `${company.url}/#organization`,
         name: company.name,
         legalName: company.legalName,
         url: company.url,
       },
-      areaServed: { "@type": "Country", name: lang === "es" ? "Perú" : "Peru" },
+      areaServed: [
+        { "@type": "Country", name: lang === "es" ? "Perú" : "Peru" },
+        ...company.serviceCities.map((city) => ({ "@type": "City", name: city })),
+      ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: t.servicesTitle[lang],

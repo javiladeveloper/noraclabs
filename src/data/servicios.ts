@@ -450,6 +450,397 @@ export const servicios: Servicio[] = [
       en: "Tell us how your clinic works",
     },
   },
+  {
+    slug: "paginas-web-peru",
+    corto: { es: "Páginas web en Perú", en: "Websites in Peru" },
+    metaTitle: {
+      es: "Diseño de páginas web en Perú para negocios | Norac Labs",
+      en: "Business website design in Peru | Norac Labs",
+    },
+    metaDescription: {
+      es: "Diseñamos páginas web rápidas y optimizadas para Google en Perú: pensadas para generar clientes por WhatsApp en Tacna, Lima, Arequipa y todo el país.",
+      en: "We design fast, Google-optimized business websites in Peru built to turn visitors into WhatsApp leads across Tacna, Lima, Arequipa and nationwide.",
+    },
+    serviceType: { es: "Diseño y desarrollo de páginas web", en: "Website design and development" },
+    h1: {
+      es: "Diseño de páginas web en Perú pensadas para vender",
+      en: "Business websites in Peru built to convert",
+    },
+    intro: {
+      es: "Una página lenta o genérica hace que tus clientes cierren la pestaña antes de escribirte. Diseñamos sitios web rápidos, con tu propia marca, preparados para aparecer en Google y con botón directo a tu WhatsApp para que cada visita se convierta en una conversación real.",
+      en: "A slow or generic site makes visitors close the tab before messaging you. We build fast, branded websites structured to rank on Google and wired straight to your WhatsApp so every visit turns into a real conversation.",
+    },
+    whatsappText: {
+      es: "Hola, quiero cotizar una página web profesional para mi negocio.",
+      en: "Hi, I'd like a quote for a professional business website.",
+    },
+    paraTiTitulo: { es: "Te sirve si…", en: "It's for you if…" },
+    paraTi: [
+      {
+        es: "Solo dependes de redes sociales y quieres que te encuentren cuando te buscan en Google.",
+        en: "You rely only on social media and want customers to find you when they search on Google.",
+      },
+      {
+        es: "Tu página actual se ve antigua, tarda en cargar en celular o no trae mensajes nuevos.",
+        en: "Your current site looks outdated, loads slowly on mobile or doesn't bring in new leads.",
+      },
+      {
+        es: "Inviertes en anuncios de Facebook, Instagram o Google y necesitas una página que cierre la venta.",
+        en: "You invest in Facebook, Instagram or Google ads and need a landing page that converts.",
+      },
+      {
+        es: "Quieres transmitir seriedad frente a empresas, pacientes o clientes de otras ciudades del Perú.",
+        en: "You want to project credibility with businesses, patients or clients across Peru.",
+      },
+    ],
+    incluyeTitulo: { es: "Qué incluye tu página web", en: "What your website includes" },
+    incluye: [
+      {
+        icon: "cloud",
+        title: { es: "Diseño comercial a medida", en: "Commercial custom design" },
+        body: {
+          es: "Sin plantillas pesadas ni textos de relleno: diseñamos tu web alrededor de lo que vendes y de cómo decide tu cliente en celular y computadora.",
+          en: "No bloated templates or filler copy: we design around what you sell and how your customers decide on mobile and desktop.",
+        },
+      },
+      {
+        icon: "architecture",
+        title: { es: "Velocidad y SEO desde el día uno", en: "Speed and SEO from day one" },
+        body: {
+          es: "Estructura técnica limpia, títulos, descripciones, mapa del sitio y datos estructurados para que Google indexe bien tus servicios y tu ciudad.",
+          en: "Clean technical architecture, metadata, sitemap and structured data so Google properly indexes your services and location.",
+        },
+      },
+      {
+        icon: "ai",
+        title: { es: "Conversión directa a WhatsApp", en: "Direct WhatsApp conversion" },
+        body: {
+          es: "Botones claros en cada sección con mensajes prellenados por servicio, y opción de conectar un agente de IA que responda 24/7.",
+          en: "Clear buttons in every section with pre-filled messages per service, plus the option to connect a 24/7 AI agent.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Formularios, mapa y analítica", en: "Forms, maps and analytics" },
+        body: {
+          es: "Formulario de cotización directo a tu correo o WhatsApp, enlaces a tus redes y medición lista para campañas de Meta Ads o Google Ads.",
+          en: "Quote forms routed to your email or WhatsApp, social links and tracking ready for Meta Ads or Google Ads campaigns.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "Tu dominio, SSL y respaldo", en: "Your domain, SSL and reliability" },
+        body: {
+          es: "Certificado de seguridad HTTPS, dominio a nombre de tu empresa y alojamiento rápido para que tu web esté siempre disponible.",
+          en: "HTTPS security certificate, domain registered to your company and fast hosting so your site stays online.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Lista para crecer contigo", en: "Built to grow with you" },
+        body: {
+          es: "Si luego necesitas catálogo conectado a stock, pagos con tarjeta, reservas o facturación SUNAT, tu web puede conectarse sin empezar de cero.",
+          en: "If you later need live stock, card checkout, bookings or SUNAT e-invoicing, your site expands without starting from scratch.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "Hecha por el mismo equipo de nuestros productos", en: "Built by the team behind our own products" },
+    pruebaTexto: {
+      es: "Todos los productos de Norac Labs operan en la web con miles de visitas y usuarios reales en el Perú. Aplicamos esa misma ingeniería y cuidado visual a la página de tu negocio.",
+      en: "Every Norac Labs product runs on the web for real users across Peru. We bring that exact same engineering and design discipline to your business website.",
+    },
+    productos: ["leadai", "stocknow", "wappido"],
+    faqs: [
+      {
+        q: { es: "¿Atienden solo en Tacna o en todo el Perú?", en: "Do you work only in Tacna or across Peru?" },
+        a: {
+          es: "Atendemos a empresas y negocios de todo el Perú —Tacna, Lima, Arequipa, Trujillo, Cusco y cualquier ciudad— coordinando por WhatsApp y videollamada.",
+          en: "We work with businesses across all of Peru — Tacna, Lima, Arequipa, Trujillo, Cusco and beyond — coordinating via WhatsApp and video call.",
+        },
+      },
+      {
+        q: { es: "¿Mi página aparecerá en Google?", en: "Will my website show up on Google?" },
+        a: {
+          es: "La entregamos con SEO técnico completo (estructura de encabezados, metas, sitemap, velocidad móvil y datos estructurados) para que Google pueda indexarla y posicionarla correctamente.",
+          en: "We deliver complete technical SEO (heading hierarchy, metadata, sitemap, mobile speed and structured data) so Google can properly crawl and rank it.",
+        },
+      },
+      {
+        q: { es: "¿El dominio queda a nombre de mi empresa?", en: "Is the domain registered to my company?" },
+        a: {
+          es: "Sí. El dominio y el contenido pertenecen a tu negocio, y te explicamos desde el inicio qué incluye el alojamiento, el mantenimiento y las renovaciones anuales.",
+          en: "Yes. Both the domain and content belong to your business, and we explain hosting, maintenance and annual renewals clearly from the start.",
+        },
+      },
+      {
+        q: { es: "¿Puedo empezar con una web y luego agregar tienda o bot de IA?", en: "Can I start with a website and add a store or AI bot later?" },
+        a: {
+          es: "Sí. Construimos con tecnología moderna (Next.js) para que puedas sumar catálogo conectado a StockNow, pagos o un agente de IA en WhatsApp cuando tu negocio lo pida.",
+          en: "Yes. We build on modern Next.js architecture so you can add a StockNow-connected catalog, payments or a WhatsApp AI agent whenever you're ready.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "Hagamos que tu página web trabaje por tus ventas",
+      en: "Let's put your website to work bringing in clients",
+    },
+  },
+  {
+    slug: "desarrollo-de-apps",
+    corto: { es: "Apps Android y iPhone", en: "Android & iPhone apps" },
+    metaTitle: {
+      es: "Desarrollo de apps Android y iPhone en Perú | Norac Labs",
+      en: "Android and iPhone app development in Peru | Norac Labs",
+    },
+    metaDescription: {
+      es: "Desarrollamos aplicaciones móviles para Android y iOS en Perú, publicadas en Google Play y App Store, conectadas a tu sistema y a tus pagos.",
+      en: "We build mobile apps for Android and iOS in Peru, published on Google Play and the App Store, connected to your backend and payments.",
+    },
+    serviceType: { es: "Desarrollo de aplicaciones móviles", en: "Mobile app development" },
+    h1: {
+      es: "Desarrollo de apps para Android y iPhone en Perú",
+      en: "Android and iPhone app development in Peru",
+    },
+    intro: {
+      es: "Construimos aplicaciones móviles pensadas para el uso diario de tus clientes o tu equipo en campo: rápidas, con notificaciones al celular, mapas en vivo o lectura de códigos, y publicadas en Google Play y App Store.",
+      en: "We build mobile apps designed for daily use by your customers or field staff: fast, with push notifications, live maps or barcode scanning, published on Google Play and the App Store.",
+    },
+    whatsappText: {
+      es: "Hola, quiero cotizar el desarrollo de una app móvil para mi negocio.",
+      en: "Hi, I'd like a quote for building a mobile app for my business.",
+    },
+    paraTiTitulo: { es: "Te sirve si…", en: "It's for you if…" },
+    paraTi: [
+      {
+        es: "Tus clientes usan tu servicio con frecuencia y quieres estar en su celular con notificaciones y acceso directo.",
+        en: "Your customers use your service frequently and you want direct access and push notifications on their phones.",
+      },
+      {
+        es: "Tu equipo trabaja en campo, almacén o delivery y necesita registrar datos, fotos o códigos desde el móvil.",
+        en: "Your team works in the field, warehouse or delivery and needs to capture data, photos or barcodes from mobile.",
+      },
+      {
+        es: "Ya tienes un sistema web y quieres llevarlo a Android y iOS sin duplicar tu operación.",
+        en: "You already run a web system and want to extend it to Android and iOS without duplicating operations.",
+      },
+      {
+        es: "Quieres lanzar un producto digital propio con arquitectura lista para crecer.",
+        en: "You want to launch your own digital product on architecture built to scale.",
+      },
+    ],
+    incluyeTitulo: { es: "Cómo construimos tu app", en: "How we build your app" },
+    incluye: [
+      {
+        icon: "cloud",
+        title: { es: "Android y iPhone desde una base sólida", en: "Android and iPhone on a solid core" },
+        body: {
+          es: "Usamos Kotlin Multiplatform y arquitectura nativa moderna para reducir costos y mantener ambas plataformas sincronizadas.",
+          en: "We use Kotlin Multiplatform and modern native architecture to reduce cost while keeping both platforms in sync.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Panel web y backend incluidos", en: "Web dashboard and backend included" },
+        body: {
+          es: "Desarrollamos el servidor, la base de datos y el panel administrativo para que gestiones usuarios, pedidos o reportes desde tu computadora.",
+          en: "We build the API, database and admin dashboard so you manage users, orders or reports from desktop.",
+        },
+      },
+      {
+        icon: "architecture",
+        title: { es: "Mapas, cámara y avisos en vivo", en: "Maps, camera and real-time alerts" },
+        body: {
+          es: "Geolocalización con Google Maps, escaneo de códigos de barra o QR, chat interno y notificaciones push al instante.",
+          en: "Google Maps geolocation, barcode or QR scanning, in-app chat and instant push notifications.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "Publicación en tiendas oficiales", en: "Official store publishing" },
+        body: {
+          es: "Te acompañamos con los requisitos, revisiones y publicación en Google Play y en la App Store de Apple.",
+          en: "We guide you through store requirements, review checks and publishing on Google Play and the Apple App Store.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Pagos y facturación local", en: "Local payments and e-invoicing" },
+        body: {
+          es: "Integración con Mercado Pago, Culqi, validación de Yape/Plin y emisión de comprobantes SUNAT cuando tu modelo lo requiere.",
+          en: "Integration with Mercado Pago, Culqi, Yape/Plin verification and SUNAT e-invoicing whenever your business needs it.",
+        },
+      },
+      {
+        icon: "ai",
+        title: { es: "Soporte y evolución continua", en: "Ongoing support and updates" },
+        body: {
+          es: "Seguimos contigo después del lanzamiento para actualizar versiones de Android/iOS y sumar funciones según el uso real.",
+          en: "We stay with you after launch to keep up with Android/iOS updates and ship improvements driven by real usage.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "Apps propias en producción", en: "Our own apps in production" },
+    pruebaTexto: {
+      es: "Nuestras aplicaciones de Sania (clínicas), FitCore (gimnasios), StockNow (almacenes) y Light Drive (movilidad en Tacna) ya operan en teléfonos reales todos los días.",
+      en: "Our apps for Sania (clinics), FitCore (gyms), StockNow (warehouses) and Light Drive (mobility in Tacna) run on real phones every day.",
+    },
+    productos: ["sania", "fitcore", "stocknow"],
+    faqs: [
+      {
+        q: { es: "¿Puedo lanzar primero solo en Android y luego en iPhone?", en: "Can I launch on Android first and add iPhone later?" },
+        a: {
+          es: "Sí. En muchos negocios del Perú empezar en Android permite validar más rápido con menor inversión, dejando la base lista para publicar en iOS cuando convenga.",
+          en: "Yes. For many businesses in Peru, launching on Android first validates faster at lower cost while keeping the codebase ready for iOS.",
+        },
+      },
+      {
+        q: { es: "¿Ustedes ayudan con las cuentas de Google Play y App Store?", en: "Do you help with Google Play and App Store accounts?" },
+        a: {
+          es: "Sí, te guiamos paso a paso para crear la cuenta de desarrollador a nombre de tu empresa y pasar la revisión de ambas tiendas.",
+          en: "Yes, we guide you step by step to register developer accounts under your company and pass both store reviews.",
+        },
+      },
+      {
+        q: { es: "¿Una app siempre es mejor que una web móvil?", en: "Is a mobile app always better than a mobile web app?" },
+        a: {
+          es: "No siempre. Antes de cotizar revisamos tu caso contigo: si una web rápida resuelve mejor tu necesidad y cuesta menos, te lo decimos con total transparencia.",
+          en: "Not always. Before quoting we review your use case honestly: if a fast web app solves it better at lower cost, we'll tell you upfront.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "Cuéntanos la app que quieres construir",
+      en: "Tell us about the app you want to build",
+    },
+  },
+  {
+    slug: "automatizacion-con-ia",
+    corto: { es: "Automatización con IA", en: "AI automation" },
+    metaTitle: {
+      es: "Automatización con IA y agentes para empresas en Perú | Norac Labs",
+      en: "AI automation and agents for businesses in Peru | Norac Labs",
+    },
+    metaDescription: {
+      es: "Implementamos agentes de inteligencia artificial y automatización de procesos para empresas en Perú: atención 24/7, lectura de documentos y conexión con tus sistemas.",
+      en: "We build AI agents and workflow automation for businesses in Peru: 24/7 customer handling, document reading and real integrations with your systems.",
+    },
+    serviceType: { es: "Automatización con inteligencia artificial", en: "AI workflow automation" },
+    h1: {
+      es: "Automatización con IA y agentes para tu empresa",
+      en: "AI automation and agents for your business",
+    },
+    intro: {
+      es: "Eliminamos horas de trabajo repetitivo que frenan a tu equipo: copiar datos de comprobantes, responder los mismos mensajes, perseguir seguimientos o cruzar archivos en Excel. Construimos agentes de IA conectados a tu operación real.",
+      en: "We eliminate repetitive hours holding your team back: copying receipt data, answering the same messages, chasing follow-ups or reconciling spreadsheets. We build AI agents wired into your actual operations.",
+    },
+    whatsappText: {
+      es: "Hola, quiero automatizar procesos con inteligencia artificial en mi empresa.",
+      en: "Hi, I want to automate business workflows with AI.",
+    },
+    paraTiTitulo: { es: "Te sirve si…", en: "It's for you if…" },
+    paraTi: [
+      {
+        es: "Tu equipo pasa horas al día copiando pedidos, comprobantes de pago o facturas entre WhatsApp y Excel.",
+        en: "Your team spends hours every day copying orders, payment screenshots or invoices between WhatsApp and Excel.",
+      },
+      {
+        es: "Pierdes oportunidades porque nadie hace seguimiento a tiempo a quienes pidieron información.",
+        en: "You lose deals because nobody follows up on time with people who requested information.",
+      },
+      {
+        es: "Quieres que la IA consulte tus documentos, precios o stock reales en lugar de inventar respuestas.",
+        en: "You want AI grounded in your real documents, pricing or inventory instead of guessing answers.",
+      },
+      {
+        es: "Necesitas automatizar atención y operación sin perder el control humano cuando un caso es delicado.",
+        en: "You need automated customer service and workflows while keeping human handoff for sensitive cases.",
+      },
+    ],
+    incluyeTitulo: { es: "Qué podemos automatizar hoy", en: "What we can automate today" },
+    incluye: [
+      {
+        icon: "ai",
+        title: { es: "Agentes comerciales 24/7", en: "24/7 sales agents" },
+        body: {
+          es: "Califican prospectos, responden dudas con tu catálogo real, hacen seguimiento automático y agendan reuniones o citas.",
+          en: "Qualify leads, answer questions from your live catalog, run automated follow-ups and book meetings or appointments.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Lectura automática de comprobantes y XML", en: "Automated receipt and XML reading" },
+        body: {
+          es: "Validación automática de capturas de Yape o Plin y carga de facturas de proveedores desde XML directo a tu inventario o sistema.",
+          en: "Automatic verification of Yape or Plin payment screenshots and supplier invoice XML ingestion straight into your inventory or ERP.",
+        },
+      },
+      {
+        icon: "architecture",
+        title: { es: "Búsqueda inteligente en tus documentos (RAG)", en: "Smart search over your documents (RAG)" },
+        body: {
+          es: "Asistentes internos entrenados con tus manuales, políticas, catálogos técnicos o contratos para que tu equipo encuentre respuestas al segundo.",
+          en: "Internal assistants grounded in your manuals, policies, technical catalogs or contracts so your team gets answers in seconds.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "Conexión entre tus herramientas", en: "Connecting your existing tools" },
+        body: {
+          es: "Unimos WhatsApp, Instagram, Facebook, Google Calendar, tu CRM, tu inventario o tu facturación SUNAT en un solo flujo.",
+          en: "We connect WhatsApp, Instagram, Facebook, Google Calendar, your CRM, inventory or SUNAT e-invoicing in one workflow.",
+        },
+      },
+      {
+        icon: "ai",
+        title: { es: "Reglas claras y control humano", en: "Clear guardrails and human handoff" },
+        body: {
+          es: "El agente nunca inventa precios ni promete fuera de tus políticas; cuando un cliente necesita trato directo, deriva el chat a tu equipo.",
+          en: "The agent never invents prices or breaks your rules; when a customer needs a person, it routes the conversation to your team.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Medición de ahorro y resultados", en: "Measured savings and outcomes" },
+        body: {
+          es: "Medimos tiempos de respuesta, consultas resueltas y conversiones para ajustar el agente con datos reales cada semana.",
+          en: "We track response times, resolved inquiries and conversions so we keep tuning the agent with real data.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "IA en producción, no demos de laboratorio", en: "Production AI, not lab demos" },
+    pruebaTexto: {
+      es: "Nuestros propios productos —LeadAI, Sania, FitCore y Wappido— operan con agentes de IA en producción todos los días, atendiendo clientes reales en el Perú.",
+      en: "Our own products — LeadAI, Sania, FitCore and Wappido — run AI agents in production every day for real customers in Peru.",
+    },
+    productos: ["leadai", "sania", "wappido"],
+    faqs: [
+      {
+        q: { es: "¿La IA puede equivocarse o inventar precios?", en: "Can the AI make mistakes or invent prices?" },
+        a: {
+          es: "Configuramos reglas estrictas y fuentes verificadas (tu catálogo, stock o documentos). Si algo no está en tus reglas, el agente lo reconoce y deriva el caso a tu equipo.",
+          en: "We enforce strict guardrails and verified data sources (your catalog, stock or documents). If something isn't covered, the agent hands it to your team.",
+        },
+      },
+      {
+        q: { es: "¿Necesito cambiar todo el software que ya uso?", en: "Do I need to replace all the software I already use?" },
+        a: {
+          es: "No necesariamente. Revisamos qué herramientas ya tienes y conectamos la automatización sobre ellas siempre que permitan integración.",
+          en: "Not necessarily. We audit your current tools and plug automation into them wherever integrations are available.",
+        },
+      },
+      {
+        q: { es: "¿Cómo sabemos por qué proceso empezar?", en: "How do we decide which workflow to automate first?" },
+        a: {
+          es: "En una llamada corta identificamos el cuello de botella que hoy te cuesta más horas o más ventas perdidas, y empezamos por ahí.",
+          en: "In a short call we pinpoint the bottleneck costing you the most hours or lost sales today, and start there.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "¿Qué tarea repetitiva quieres quitarle a tu equipo?",
+      en: "Which repetitive task do you want off your team's plate?",
+    },
+  },
 ];
 
 export const servicioPorSlug = (slug: string) => servicios.find((s) => s.slug === slug);

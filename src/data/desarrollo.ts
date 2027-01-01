@@ -101,6 +101,24 @@ export const desarrolloQueHacemos: Localized[] = [
 
 export const desarrolloServicios: DesarrolloServicio[] = [
   {
+    icon: "cloud",
+    pagina: "paginas-web-peru",
+    title: { es: "Páginas web profesionales para negocios", en: "Professional business websites" },
+    body: {
+      es: "Páginas web comerciales rápidas, pensadas para posicionarse en Google y convertir visitas en conversaciones directas por WhatsApp, desde cualquier ciudad del Perú.",
+      en: "Fast commercial websites built to rank on Google and turn visitors into direct WhatsApp conversations across Peru.",
+    },
+  },
+  {
+    icon: "cloud",
+    pagina: "tienda-online",
+    title: { es: "Tiendas online conectadas a tu stock", en: "Online stores connected to your stock" },
+    body: {
+      es: "Tiendas online conectadas a tu inventario para que lo que se vende en la web descuente el stock real, con pagos con tarjeta, WhatsApp y Libro de Reclamaciones.",
+      en: "Online stores connected to your inventory so web sales update your real stock, with card payments, WhatsApp and Peru's required complaints book.",
+    },
+  },
+  {
     icon: "architecture",
     title: { es: "Software a medida y sistemas de gestión", en: "Custom software and management systems" },
     body: {
@@ -110,15 +128,7 @@ export const desarrolloServicios: DesarrolloServicio[] = [
   },
   {
     icon: "cloud",
-    pagina: "tienda-online",
-    title: { es: "Páginas web y tiendas online", en: "Websites and online stores" },
-    body: {
-      es: "Páginas web rápidas y bien posicionadas en Google, y tiendas online conectadas a tu inventario para que lo que se vende en la web descuente el stock real.",
-      en: "Fast websites that rank on Google, and online stores connected to your inventory so web sales come off your real stock.",
-    },
-  },
-  {
-    icon: "cloud",
+    pagina: "desarrollo-de-apps",
     title: { es: "Apps para Android y iPhone", en: "Android and iPhone apps" },
     body: {
       es: "Aplicaciones móviles para tu equipo o tus clientes, publicadas en Google Play y en la App Store, con avisos al celular.",
@@ -136,6 +146,7 @@ export const desarrolloServicios: DesarrolloServicio[] = [
   },
   {
     icon: "ai",
+    pagina: "automatizacion-con-ia",
     title: { es: "Agentes de IA y automatización", en: "AI agents and automation" },
     body: {
       es: "Agentes con inteligencia artificial que entienden lo que escribe tu cliente y usan la información de tu negocio para vender y atender. También automatizamos tareas del día a día, como leer comprobantes de Yape o clasificar a los interesados.",

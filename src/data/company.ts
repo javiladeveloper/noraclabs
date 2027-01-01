@@ -24,6 +24,14 @@ export const company = {
   url: "https://www.noraclabs.com",
   /** Página de empresa en LinkedIn (creada 2026-12-25). El perfil personal del fundador va en /fundador. */
   linkedin: "https://www.linkedin.com/company/noraclabs/",
+  socials: {
+    linkedin: "https://www.linkedin.com/company/noraclabs/",
+    facebook: "https://www.facebook.com/profile.php?id=61592867876468",
+    instagram: "https://www.instagram.com/noraclabs/",
+    tiktok: "https://www.tiktok.com/@noraclabs",
+    youtube: "https://www.youtube.com/@noraclabs",
+  },
+  serviceCities: ["Tacna", "Lima", "Arequipa", "Trujillo", "Cusco", "Piura", "Chiclayo"],
 };
 
 /** Cifras de la empresa: solo lo que se puede sostener. */
@@ -35,7 +43,7 @@ export const companyMetrics: CompanyMetric[] = [
     label: { es: "clínicas trabajan con Sania", en: "clinics run on Sania" },
   },
   {
-    value: "5",
+    value: "6",
     label: { es: "productos propios en producción", en: "own products in production" },
   },
   {
@@ -97,8 +105,8 @@ export const companyFaqs: CompanyFaq[] = [
   {
     q: { es: "¿Qué hace Norac Labs?", en: "What does Norac Labs do?" },
     a: {
-      es: "Somos una empresa peruana de software. Creamos y operamos nuestros propios productos —Sania, FitCore, LeadAI, FacNow y StockNow— y también desarrollamos software a medida.",
-      en: "We're a Peruvian software company. We build and run our own products — Sania, FitCore, LeadAI, FacNow and StockNow — and we also build custom software.",
+      es: "Somos una empresa peruana de software. Creamos y operamos nuestros propios productos —Sania, FitCore, LeadAI, Wappido, FacNow y StockNow— y también desarrollamos páginas web, tiendas online, apps y software a medida.",
+      en: "We're a Peruvian software company. We build and run our own products — Sania, FitCore, LeadAI, Wappido, FacNow and StockNow — and we also build websites, online stores, apps and custom software.",
     },
   },
   {

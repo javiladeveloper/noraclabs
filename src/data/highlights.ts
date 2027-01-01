@@ -38,6 +38,8 @@ export type Service = {
   icon: "architecture" | "ai" | "cloud" | "data";
   title: Localized;
   body: Localized;
+  href?: string;
+  linkLabel?: Localized;
 };
 
 export const services: Service[] = [
@@ -48,29 +50,37 @@ export const services: Service[] = [
       es: "Chatbots y agentes con inteligencia artificial que atienden tu WhatsApp, Instagram y Facebook, y automatizan tareas repetitivas para que tu equipo dedique su tiempo a lo importante.",
       en: "Chatbots and AI agents that answer your WhatsApp, Instagram and Facebook, and automate repetitive tasks so your team can spend time on what matters.",
     },
+    href: "/chatbot-para-whatsapp",
+    linkLabel: { es: "Ver chatbot para WhatsApp", en: "See WhatsApp chatbot" },
   },
   {
     icon: "cloud",
-    title: { es: "Apps y páginas web a medida", en: "Custom apps & websites" },
+    title: { es: "Páginas web, tiendas y apps a medida", en: "Custom websites, stores & apps" },
     body: {
-      es: "Diseñamos y desarrollamos aplicaciones móviles y sitios web hechos para tu negocio, rápidos y fáciles de usar.",
-      en: "We design and build mobile apps and websites made for your business — fast and easy to use.",
+      es: "Diseñamos y desarrollamos páginas web pensadas para vender, tiendas online con stock real y aplicaciones móviles Android y iPhone rápidas y fáciles de usar.",
+      en: "We design and build conversion-ready websites, inventory-synced online stores and fast Android and iPhone apps.",
     },
+    href: "/paginas-web-peru",
+    linkLabel: { es: "Ver páginas web en Perú", en: "See websites in Peru" },
   },
   {
     icon: "architecture",
-    title: { es: "Sistemas de gestión", en: "Management systems" },
+    title: { es: "Sistemas de gestión a medida", en: "Custom management systems" },
     body: {
       es: "Digitalizamos tus procesos: ventas, clientes, inventario o citas en un solo sistema ordenado y accesible desde cualquier lugar.",
       en: "We digitize your processes — sales, clients, inventory or appointments — in one tidy system, accessible from anywhere.",
     },
+    href: "/desarrollo-de-software",
+    linkLabel: { es: "Ver desarrollo a medida", en: "See custom development" },
   },
   {
     icon: "data",
-    title: { es: "Integraciones y datos", en: "Integrations & data" },
+    title: { es: "Integraciones y automatización", en: "Integrations & automation" },
     body: {
-      es: "Conectamos tus herramientas (pagos, WhatsApp, facturación) y ordenamos tu información para que tomes mejores decisiones.",
-      en: "We connect your tools (payments, WhatsApp, billing) and organize your data so you make better decisions.",
+      es: "Conectamos tus herramientas (pagos, WhatsApp, facturación SUNAT) y automatizamos tareas con IA para que tu equipo trabaje con orden.",
+      en: "We connect your tools (payments, WhatsApp, SUNAT e-invoicing) and automate workflows with AI so your team runs smoothly.",
     },
+    href: "/automatizacion-con-ia",
+    linkLabel: { es: "Ver automatización con IA", en: "See AI automation" },
   },
 ];

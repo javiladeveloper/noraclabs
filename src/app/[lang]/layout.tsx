@@ -47,47 +47,110 @@ export async function generateMetadata({
   };
 }
 
-const ORGANIZACION = {
+const ORGANIZACION_GRAPH = {
   "@context": "https://schema.org",
-  // ProfessionalService (2026-12-25, SEO): además de organización, es un
-  // negocio que presta servicios de desarrollo de software en Tacna.
-  "@type": ["Organization", "ProfessionalService"],
-  name: company.name,
-  description:
-    "Empresa de desarrollo de software en Tacna, Perú: software a medida, páginas web, tiendas online, apps Android y iPhone, chatbots para WhatsApp y agentes de IA.",
-  areaServed: { "@type": "Country", name: "Perú" },
-  knowsAbout: [
-    "Desarrollo de software a medida",
-    "Desarrollo de páginas web",
-    "Tiendas online",
-    "Desarrollo de apps Android y iOS",
-    "Chatbots para WhatsApp",
-    "Agentes de inteligencia artificial",
-    "Automatización de procesos",
-    "Facturación electrónica SUNAT",
+  "@graph": [
+    {
+      // ProfessionalService (2026-12-25, SEO): además de organización, es un
+      // negocio que presta servicios de desarrollo de software en Perú.
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": `${company.url}/#organization`,
+      name: company.name,
+      description:
+        "Empresa de desarrollo de software en Tacna, Perú: software a medida, páginas web, tiendas online, apps Android y iPhone, chatbots para WhatsApp y agentes de IA para empresas de todo el Perú y Latinoamérica.",
+      areaServed: [
+        { "@type": "Country", name: "Perú" },
+        ...company.serviceCities.map((city) => ({ "@type": "City", name: city })),
+      ],
+      knowsAbout: [
+        "Desarrollo de software a medida",
+        "Diseño y desarrollo de páginas web en Perú",
+        "Tiendas online conectadas a inventario",
+        "Desarrollo de apps Android y iOS",
+        "Chatbots para WhatsApp",
+        "Agentes de inteligencia artificial",
+        "Automatización de procesos con IA",
+        "Facturación electrónica SUNAT",
+      ],
+      legalName: company.legalName,
+      url: company.url,
+      logo: `${company.url}/logo-norac.png`,
+      image: `${company.url}/og.png`,
+      priceRange: "$$",
+      sameAs: Object.values(company.socials),
+      taxID: company.ruc,
+      email: company.email,
+      telephone: company.phone,
+      slogan: "Software que atiende por ti",
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: company.whatsappLabel,
+          contactType: "sales",
+          areaServed: "PE",
+          availableLanguage: ["Spanish", "English"],
+          url: `https://wa.me/${company.whatsapp}`,
+        },
+        {
+          "@type": "ContactPoint",
+          telephone: company.phone,
+          contactType: "customer support",
+          areaServed: "PE",
+          availableLanguage: ["Spanish", "English"],
+        },
+      ],
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday",
+          ],
+          opens: "09:00",
+          closes: "20:00",
+        },
+      ],
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Cal. José Olaya 110, Urb. Bolognesi",
+        addressLocality: "Tacna",
+        addressRegion: "Tacna",
+        addressCountry: "PE",
+      },
+      founder: {
+        "@type": "Person",
+        "@id": `${company.url}/es/fundador#person`,
+        name: "Jonathan Joan Avila Huamolle",
+        url: `${company.url}/es/fundador`,
+      },
+      foundingDate: "2026-08-11",
+      brand: [
+        { name: "Sania", url: "https://www.saniape.com/" },
+        { name: "FitCore", url: "https://fitcorecenter.com/" },
+        { name: "LeadAI", url: "https://leadai-pe.com/" },
+        { name: "Wappido", url: "https://wappido.com/" },
+        { name: "FacNow", url: "https://facnow.net/" },
+        { name: "StockNow", url: "https://stocknowpe.com/" },
+      ].map((b) => ({
+        "@type": "Brand",
+        name: b.name,
+        url: b.url,
+      })),
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${company.url}/#website`,
+      url: company.url,
+      name: company.name,
+      inLanguage: ["es-PE", "en-US"],
+      publisher: { "@id": `${company.url}/#organization` },
+    },
   ],
-  legalName: company.legalName,
-  url: company.url,
-  logo: `${company.url}/logo-norac.png`,
-  image: `${company.url}/og.png`,
-  // sameAs: le dice a Google que la página de LinkedIn es de esta misma empresa.
-  sameAs: [company.linkedin],
-  taxID: company.ruc,
-  email: company.email,
-  telephone: company.phone,
-  slogan: "Software que atiende por ti",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Cal. José Olaya 110, Urb. Bolognesi",
-    addressLocality: "Tacna",
-    addressCountry: "PE",
-  },
-  founder: { "@type": "Person", name: "Jonathan Joan Avila Huamolle" },
-  foundingDate: "2026-08-11",
-  brand: ["Sania", "FitCore", "LeadAI", "FacNow", "StockNow"].map((name) => ({
-    "@type": "Brand",
-    name,
-  })),
 };
 
 export default async function RootLayout({
@@ -108,7 +171,7 @@ export default async function RootLayout({
             desarrollador de individual a organización. */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZACION) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZACION_GRAPH) }}
         />
         {children}
       </body>

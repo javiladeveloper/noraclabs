@@ -8,6 +8,7 @@ import { profile } from "@/data/profile";
 import { services } from "@/data/highlights";
 import { steps } from "@/data/content";
 import { company, companyFaqs, companyMetrics, pillars } from "@/data/company";
+import { servicios } from "@/data/servicios";
 import { Navbar } from "@/components/Navbar";
 import { ProjectCard } from "@/components/ProjectCard";
 import { ScrollProgress } from "@/components/ScrollProgress";
@@ -27,6 +28,7 @@ export async function generateMetadata({
 }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
+  const dict = await getDictionary(lang);
   return {
     alternates: {
       canonical: `/${lang}`,
@@ -34,6 +36,15 @@ export async function generateMetadata({
         ...Object.fromEntries(locales.map((l) => [l, `/${l}`])),
         "x-default": "/es",
       },
+    },
+    openGraph: {
+      url: `/${lang}`,
+      title: dict.meta.title,
+      description: dict.meta.description,
+      images: [{ url: "/og.png", width: 1408, height: 768 }],
+      type: "website",
+      siteName: "Norac Labs",
+      locale: lang === "es" ? "es_PE" : "en_US",
     },
   };
 }
@@ -64,11 +75,24 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
   const titleWords = dict.hero.title.split(" ");
   const afterTitle = 140 + titleWords.length * 80;
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: companyFaqs.map((f) => ({
+      "@type": "Question",
+      name: f.q[lang],
+      acceptedAnswer: { "@type": "Answer", text: f.a[lang] },
+    })),
+  };
 
   return (
     <>
       <ScrollProgress />
       <Navbar lang={lang} dict={dict} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
 
       <main className="mx-auto max-w-6xl px-6 sm:px-8">
         {/* Hero */}
@@ -349,18 +373,37 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                     <p className="mt-2 text-sm leading-relaxed text-muted">
                       {s.body[lang]}
                     </p>
+                    {s.href && s.linkLabel && (
+                      <a
+                        href={`/${lang}${s.href}`}
+                        className="mt-3 inline-block text-sm font-medium text-accent hover:underline"
+                      >
+                        {s.linkLabel[lang]} →
+                      </a>
+                    )}
                   </div>
                 </div>
               </Reveal>
             ))}
           </div>
           <Reveal>
-            <a
-              href={`/${lang}/desarrollo-de-software`}
-              className="mt-8 inline-flex rounded-full border border-border px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent"
-            >
-              {dict.custom.cta} →
-            </a>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href={`/${lang}/desarrollo-de-software`}
+                className="inline-flex rounded-full border border-border px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent"
+              >
+                {dict.custom.cta} →
+              </a>
+              {servicios.map((srv) => (
+                <a
+                  key={srv.slug}
+                  href={`/${lang}/${srv.slug}`}
+                  className="inline-flex rounded-full border border-border/70 bg-card/40 px-4 py-2 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-foreground"
+                >
+                  {srv.corto[lang]}
+                </a>
+              ))}
+            </div>
           </Reveal>
 
           <Reveal>
