@@ -60,6 +60,19 @@ export default async function Disenos({ params }: PageProps<"/[lang]/disenos">) 
             {t.h1[lang]}
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{t.intro[lang]}</p>
+          <ul className="mt-9 flex flex-wrap gap-2.5">
+            {disenos.map((d) => (
+              <li key={d.slug}>
+                <a
+                  href={`/disenos/${d.slug}`}
+                  className="block rounded-full px-5 py-3 font-semibold transition-transform duration-150 active:scale-95"
+                  style={{ background: d.fondo, color: d.tinta }}
+                >
+                  {d.rubro[lang]}
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {disenos.map((d) => (

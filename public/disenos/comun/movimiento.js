@@ -11,7 +11,7 @@ window.MOV = (() => {
     const t = ms => { id = requestAnimationFrame(t); if (ms - ult < cada) return; ult = ms; paso(ms / 1000); };
     const mover = si => { cancelAnimationFrame(id); if (si && !document.hidden) id = requestAnimationFrame(t); };
     if (quieto) { paso(8); return () => paso(8); }
-    new IntersectionObserver(([e]) => { visto = e.isIntersecting; mover(visto); }).observe(el);
+    new IntersectionObserver(es => { visto = es[es.length - 1].isIntersecting; mover(visto); }).observe(el);
     document.addEventListener('visibilitychange', () => mover(visto)); return () => {};
   }
   /** Fondo con un fragment shader. `datos()` da los uniforms en cada cuadro. Sin WebGL queda el color de la página. */
