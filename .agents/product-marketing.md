@@ -1,6 +1,6 @@
 # Product Marketing Context — Norac Labs
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2027-01-01
 
 ## Product Overview
@@ -11,7 +11,7 @@
 **Business model:**
 - Proyectos a medida (páginas web comerciales, tiendas online, apps, sistemas internos, integraciones IA + WhatsApp): cobro por proyecto/hitos (nunca mostrar precio frío `desde US$ 600` en contenido orgánico o bios).
 - Productos SaaS propios: suscripción mensual en soles/dólares con soporte humano asignado.
-- Programa de Referidos (`https://www.noraclabs.com/referidos`): **10%** del proyecto cerrado en webs/software/IA a medida, o **20%** del primer mes en SaaS, pagado en 24h por Yape/Plin/transferencia contra abono del cliente (protección 60 días).
+- Programa de Referidos (`https://www.noraclabs.com/referidos`): **10%** del proyecto cerrado con **tope máximo de S/ 1,000 por proyecto** en webs/software/IA a medida (o **20%** del primer mes en SaaS), pagado en 24h por Yape/Plin/transferencia contra abono del cliente (protección 60 días) + **3 demos visuales o diagnóstico gratis para el referido** (incentivo doble).
 
 ## Target Audience
 **Target companies:** Pymes y empresas en crecimiento en Perú (Tacna, Lima, Arequipa, Trujillo, Cusco, Piura, Chiclayo) y LATAM: clínicas/consultorios, distribuidoras, ferreterías, restaurantes/pollerías, gimnasios, comercios minoristas, estudios contables, constructoras y empresas de servicios con 3 a 80 trabajadores.
@@ -195,4 +195,5 @@ Cada cliente tiene a alguien del equipo en WhatsApp que conoce su negocio y mejo
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v2 (2027-01-01) — Added S/ 1,000 max cap to 10% referral commission + double-sided reward (3 free demos/audit for referred lead); added `/calculadora` free tool and 4 programmatic SEO pages.
 - v1 (2027-01-01) — Initial context auto-drafted from `noraclabs.com`, `Estudio reels`, live Meta Ads audit, TikTok organic audit, and newly launched `noraclabs.com/referidos` 10% referral program.

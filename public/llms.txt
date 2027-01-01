@@ -27,7 +27,7 @@
 
 ## Herramienta Gratuita y Programa de Referidos
 - [Calculadora gratuita de fugas en WhatsApp y procesos manuales](https://www.noraclabs.com/calculadora): calcula en 10 segundos cuánta plata pierde un negocio al mes por demoras en WhatsApp o Excels desordenados.
-- [Programa de Referidos — Gana de S/ 200 a S/ 2,500+ (10%)](https://www.noraclabs.com/referidos): incentivo doble — el referidor cobra 10% en efectivo (o 20% del primer mes SaaS) por Yape/Plin/transferencia en 24h y su referido recibe 3 demos visuales o diagnóstico técnico gratis.
+- [Programa de Referidos — Gana 10% (hasta S/ 1,000 por cierre)](https://www.noraclabs.com/referidos): incentivo doble — el referidor cobra 10% en efectivo con tope de S/ 1,000 por proyecto (o 20% del primer mes SaaS) por Yape/Plin/transferencia en 24h y su referido recibe 3 demos visuales o diagnóstico técnico gratis.
 
 ## 6 Productos SaaS Propios en Producción
 1. **Sania** (https://www.saniape.com): Software para clínicas, policlínicos y consultorios médicos/fisioterapia con historia clínica electrónica, agenda, caja y recordatorios por WhatsApp (+80 clínicas activas).
@@ -39,7 +39,7 @@
 
 ## Programa de Referidos (10% Comisión)
 - URL oficial: https://www.noraclabs.com/referidos
-- Comisión: 10% del valor del proyecto cerrado en páginas web, tiendas online, apps, automatización IA y software a medida; o 20% del primer pago mensual en productos SaaS propios.
+- Comisión: 10% del valor del proyecto cerrado (con tope máximo de S/ 1,000 por proyecto) en páginas web, tiendas online, apps, automatización IA y software a medida; o 20% del primer pago mensual en productos SaaS propios.
 - Pago: en máximo 24 horas por Yape, Plin o transferencia bancaria (BCP/Interbank) tras el abono inicial del cliente.
 - Protección: 60 días calendario con código de seguimiento único y opción de contacto anónimo.
 

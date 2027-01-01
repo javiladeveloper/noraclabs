@@ -22,7 +22,7 @@ const SOLUTIONS: SolutionOption[] = [
       en: "Website / Online Store",
     },
     rate: { es: "10% del proyecto", en: "10% of project" },
-    payout: { es: "S/ 200 – S/ 450", en: "$60 – $130 USD" },
+    payout: { es: "S/ 150 – S/ 350", en: "$45 – $100 USD" },
     example: {
       es: "Ej: web comercial, catálogo o tienda online con Yape/Plin.",
       en: "E.g. commercial website or online store.",
@@ -35,7 +35,7 @@ const SOLUTIONS: SolutionOption[] = [
       en: "WhatsApp AI Agent + Sales CRM",
     },
     rate: { es: "10% de implementación", en: "10% of setup" },
-    payout: { es: "S/ 350 – S/ 900", en: "$100 – $260 USD" },
+    payout: { es: "S/ 300 – S/ 700", en: "$85 – $200 USD" },
     example: {
       es: "Ej: bot 24/7 que clasifica leads, responde en 3s y hace seguimiento.",
       en: "E.g. 24/7 AI agent that qualifies leads and follows up.",
@@ -47,8 +47,8 @@ const SOLUTIONS: SolutionOption[] = [
       es: "Software a Medida / App Móvil",
       en: "Custom Software / Mobile App",
     },
-    rate: { es: "10% del proyecto", en: "10% of project" },
-    payout: { es: "S/ 800 – S/ 2,500+", en: "$250 – $750+ USD" },
+    rate: { es: "10% (tope S/ 1,000)", en: "10% (cap S/ 1,000)" },
+    payout: { es: "S/ 500 – S/ 1,000", en: "$140 – $280 USD" },
     example: {
       es: "Ej: control de caja, inventario, almacén, pedidos o facturación SUNAT.",
       en: "E.g. inventory, POS, operations or custom mobile app.",

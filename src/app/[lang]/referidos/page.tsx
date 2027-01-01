@@ -20,11 +20,11 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   const isEs = lang === "es";
   const title = isEs
-    ? "Gana de S/ 200 a S/ 2,500+ por Referido (10%) | Norac Labs"
-    : "Earn 10% Cash per Referral ($60 – $750+) | Norac Labs";
+    ? "Programa de Referidos · Gana 10% (hasta S/ 1,000 por cierre) | Norac Labs"
+    : "Referral Program · Earn 10% (up to S/ 1,000 per close) | Norac Labs";
   const description = isEs
-    ? "Recomienda a negocios que necesiten web, software a medida o IA para WhatsApp: tú ganas de S/ 200 a S/ 2,500+ en efectivo (10%) y tu referido recibe 3 demos visuales o diagnóstico gratis."
-    : "Refer businesses that need websites, custom software or WhatsApp AI: you earn 10% cash and your referral gets 3 free visual demos or a free tech audit.";
+    ? "Recomienda negocios que necesiten web, software a medida o IA para WhatsApp: tú ganas el 10% en efectivo (hasta S/ 1,000 por proyecto) y tu referido recibe 3 demos visuales o diagnóstico gratis."
+    : "Refer businesses needing websites, custom software or WhatsApp AI: earn 10% cash (up to S/ 1,000) and your referral gets 3 free visual demos or a free audit.";
 
   return {
     title,
@@ -70,8 +70,8 @@ export default async function ReferidosPage({
         en: "How much do I earn per referral?",
       },
       a: {
-        es: "Ganas el 10% del monto del proyecto cerrado en páginas web, tiendas online, integraciones de IA o software a medida. Si tu referido contrata uno de nuestros productos SaaS por suscripción (Sania, LeadAI, FacNow, StockNow, FitCore o Wappido), ganas el 20% de su primer pago mensual.",
-        en: "You earn 10% of the closed project value on websites, online stores, AI integrations or custom software, or 20% of the first monthly payment on our SaaS products.",
+        es: "Ganas el 10% del monto del proyecto cerrado (con un tope máximo de S/ 1,000 por proyecto) en páginas web, tiendas online, integraciones de IA o software a medida. Si tu referido contrata uno de nuestros productos SaaS por suscripción (Sania, LeadAI, FacNow, StockNow, FitCore o Wappido), ganas el 20% de su primer pago mensual.",
+        en: "You earn 10% of the closed project value (capped at S/ 1,000 per project) on websites, online stores, AI integrations or custom software, or 20% of the first monthly payment on our SaaS products.",
       },
     },
     {
@@ -173,20 +173,20 @@ export default async function ReferidosPage({
           <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">
             {isEs ? (
               <>
-                Gana de <span className="text-emerald-400">S/ 200 a S/ 2,500+</span>{" "}
+                Gana el <span className="text-emerald-400">10% (hasta S/ 1,000)</span>{" "}
                 por cada negocio que recomiendes
               </>
             ) : (
               <>
-                Earn <span className="text-emerald-400">10% cash</span> for every
-                business you refer
+                Earn <span className="text-emerald-400">10% (up to S/ 1,000)</span>{" "}
+                for every business you refer
               </>
             )}
           </h1>
           <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
             {isEs
-              ? "Beneficio doble sin incomodidad: tú cobras el 10% en efectivo por Yape, Plin o transferencia apenas cierre, y tu referido recibe 3 demos visuales o un diagnóstico gratuito para su negocio."
-              : "Win-win double-sided reward: you earn 10% cash upon closing and your referral receives 3 free visual demos or a free technical audit."}
+              ? "Beneficio doble sin incomodidad: tú cobras el 10% en efectivo (tope S/ 1,000 por proyecto) por Yape, Plin o transferencia apenas cierre, y tu referido recibe 3 demos visuales o un diagnóstico gratuito."
+              : "Win-win double-sided reward: you earn 10% cash (up to S/ 1,000 per project) upon closing and your referral receives 3 free visual demos or a free technical audit."}
           </p>
 
           {/* Tarjeta Win-Win Doble Incentivo (skill referrals) */}
@@ -197,8 +197,8 @@ export default async function ReferidosPage({
               </p>
               <p className="mt-1 text-sm font-semibold text-foreground">
                 {isEs
-                  ? "10% en efectivo (S/ 200 a S/ 2,500+) o 20% del 1er mes SaaS"
-                  : "10% cash on projects or 20% of 1st SaaS month"}
+                  ? "10% en efectivo (hasta S/ 1,000 por proyecto) o 20% del 1er mes SaaS"
+                  : "10% cash (up to S/ 1,000 per project) or 20% of 1st SaaS month"}
               </p>
             </div>
             <div className="rounded-2xl border border-sky-400/40 bg-sky-500/10 p-4">
@@ -223,8 +223,8 @@ export default async function ReferidosPage({
             <p className="mt-2 text-3xl font-bold text-foreground">10%</p>
             <p className="mt-1 text-xs leading-relaxed text-muted">
               {isEs
-                ? "Sobre el valor del proyecto cerrado (webs, tiendas online, apps, sistemas e IA)."
-                : "Of the closed project value (websites, online stores, apps, systems & AI)."}
+                ? "Sobre el proyecto cerrado, con tope de S/ 1,000 por cliente (webs, tiendas, apps, sistemas e IA)."
+                : "Of closed project value, capped at S/ 1,000 per client (websites, stores, apps & AI)."}
             </p>
           </div>
           <div className="rounded-2xl border border-border bg-card/40 p-5">
@@ -318,8 +318,8 @@ export default async function ReferidosPage({
             <li>
               •{" "}
               {isEs
-                ? "La comisión aplica solo cuando el referido concreta y abona el proyecto o suscripción (no aplica a números falsos o sin respuesta)."
-                : "Commission applies once the referred client signs and pays their deposit."}
+                ? "La comisión es del 10% por proyecto cerrado con un tope máximo de S/ 1,000 por cliente (o 20% del 1er mes en SaaS) y aplica al abono real del cliente."
+                : "Commission is 10% per closed project capped at S/ 1,000 (or 20% of 1st SaaS month) upon verified deposit."}
             </li>
             <li>
               •{" "}

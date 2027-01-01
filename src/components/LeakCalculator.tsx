@@ -345,8 +345,8 @@ export function LeakCalculator({
               className="font-semibold text-emerald-400 underline underline-offset-4 hover:text-emerald-300"
             >
               {isEs
-                ? "Refiérelo y gana hasta S/ 2,500+ →"
-                : "Refer them & earn 10% cash →"}
+                ? "Refiérelo y gana 10% (hasta S/ 1,000) →"
+                : "Refer them & earn 10% (up to S/ 1,000) →"}
             </a>
           </p>
         </div>
