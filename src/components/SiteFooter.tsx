@@ -119,6 +119,14 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             </li>
             <li>
               <a
+                href={`/${lang}/referidos`}
+                className="font-medium text-emerald-400 transition-colors hover:text-emerald-300"
+              >
+                {dict.nav.referrals}
+              </a>
+            </li>
+            <li>
+              <a
                 href={`/${lang}/fundador`}
                 className="transition-colors hover:text-foreground"
               >
