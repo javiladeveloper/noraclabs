@@ -42,11 +42,11 @@ export const disenos: {
     marca: "Molar",
     rubro: { es: "Consultorio dental", en: "Dental office" },
     texto: {
-      es: "Tu paciente cepilla los dientes en la pantalla, se ríe un rato y pide su cita.",
-      en: "Your patient brushes the teeth on screen, has a laugh and books an appointment.",
+      es: "Un espejito de dentista recorre la foto. Tu paciente elige motivo, día y hora, y pide su cita.",
+      en: "A dental mirror moves over the photo. Patients pick a reason, day and time, and book.",
     },
-    fondo: "#b9f0dc",
-    tinta: "#0f3d4c",
+    fondo: "#9be8d3",
+    tinta: "#05282b",
   },
   {
     slug: "hotel",
