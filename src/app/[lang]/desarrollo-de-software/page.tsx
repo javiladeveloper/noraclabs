@@ -20,6 +20,7 @@ import { Reveal } from "@/components/Reveal";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { Icon } from "@/components/Icon";
 import { Faq } from "@/components/Faq";
+import { SonarLogo } from "@/components/SonarLogo";
 import { SiteFooter } from "@/components/SiteFooter";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 
@@ -305,19 +306,35 @@ export default async function DesarrolloDeSoftware({
         {/* Cierre */}
         <section className="pb-24 pt-8">
           <Reveal direction="zoom">
-            <div className="rounded-3xl border border-accent/30 bg-accent/10 px-8 py-14 text-center">
-              <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
-                {t.closingTitle[lang]}
-              </h2>
-              <p className="mx-auto mt-3 max-w-md text-muted">{t.closingBody[lang]}</p>
-              <a
-                href={whatsapp}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-8 inline-flex items-center rounded-full bg-[#25D366] px-7 py-3.5 text-sm font-semibold text-black transition-transform hover:scale-105"
-              >
-                {t.ctaPrimary[lang]}
-              </a>
+            <div className="relative overflow-hidden rounded-3xl border border-[#38BDF8]/30 bg-[radial-gradient(circle_at_50%_26%,#172554_0%,#0B1120_64%,#070A12_100%)] px-8 py-14 text-center">
+              <div className="relative flex flex-col items-center">
+                <SonarLogo size="sm" className="mb-6" />
+                <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+                  {t.closingTitle[lang]}
+                </h2>
+                <p className="mx-auto mt-3 max-w-md text-muted">{t.closingBody[lang]}</p>
+                <a
+                  href={whatsapp}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-8 inline-flex items-center rounded-full bg-[#25D366] px-7 py-3.5 text-sm font-semibold text-black transition-transform hover:scale-105"
+                >
+                  {t.ctaPrimary[lang]}
+                </a>
+                <p className="mt-5 text-xs text-muted">
+                  {lang === "es"
+                    ? "¿Conoces un negocio que necesita software, web o IA? "
+                    : "Know a business that needs custom software, a website or AI? "}
+                  <a
+                    href={`/${lang}/referidos`}
+                    className="font-semibold text-emerald-400 underline underline-offset-4 hover:text-emerald-300"
+                  >
+                    {lang === "es"
+                      ? "Refiérelo y gana 10% (hasta S/ 1,000) →"
+                      : "Refer them & earn 10% (up to S/ 1,000) →"}
+                  </a>
+                </p>
+              </div>
             </div>
           </Reveal>
         </section>
