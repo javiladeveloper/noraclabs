@@ -6,6 +6,7 @@ import { profile } from "@/data/profile";
 import { Navbar } from "@/components/Navbar";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { ReferralForm } from "@/components/ReferralForm";
+import { SonarLogo } from "@/components/SonarLogo";
 import { Faq } from "@/components/Faq";
 import { SiteFooter } from "@/components/SiteFooter";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
@@ -161,10 +162,13 @@ export default async function ReferidosPage({
       <main className="mx-auto max-w-5xl px-6 py-14 sm:px-8 sm:py-20">
         {/* Hero */}
         <section className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold text-emerald-300">
-            {isEs
-              ? "PROGRAMA DE REFERIDOS · PERÚ Y LATAM"
-              : "REFERRAL PROGRAM · PERU & LATAM"}
+          <div className="flex items-center gap-5">
+            <SonarLogo size="sm" className="shrink-0" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold text-emerald-300">
+              {isEs
+                ? "PROGRAMA DE REFERIDOS · PERÚ Y LATAM"
+                : "REFERRAL PROGRAM · PERU & LATAM"}
+            </div>
           </div>
           <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">
             {isEs ? (

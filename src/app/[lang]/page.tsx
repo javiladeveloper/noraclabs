@@ -14,6 +14,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { TiltCard } from "@/components/TiltCard";
 import { HeroOrbit } from "@/components/HeroOrbit";
+import { SonarLogo } from "@/components/SonarLogo";
 import { Reveal } from "@/components/Reveal";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
@@ -479,17 +480,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         {/* CTA */}
         <section className="py-16">
           <Reveal direction="zoom">
-            <div className="relative overflow-hidden rounded-3xl border border-accent/30 bg-accent/10 px-8 py-14 text-center">
-              <div
-                className="pointer-events-none absolute -inset-px opacity-60 blur-2xl"
-                style={{
-                  background:
-                    "radial-gradient(ellipse at center, var(--accent), transparent 70%)",
-                }}
-                aria-hidden
-              />
-              <div className="relative">
-                <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+            <div className="relative overflow-hidden rounded-3xl border border-[#38BDF8]/30 bg-[radial-gradient(circle_at_50%_26%,#172554_0%,#0B1120_64%,#070A12_100%)] px-8 py-16 text-center">
+              <div className="relative flex flex-col items-center">
+                <SonarLogo size="md" className="mb-7" />
+                <h2 className="text-2xl font-bold tracking-tight sm:text-4xl">
                   {dict.cta.title}
                 </h2>
                 <p className="mx-auto mt-3 max-w-md text-muted">{dict.cta.body}</p>

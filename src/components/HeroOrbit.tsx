@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { SonarLogo } from "./SonarLogo";
 
 export type OrbitProduct = {
   slug: string;
@@ -150,18 +151,8 @@ export function HeroOrbit({
         />
 
         {hub && (
-          <div
-            className="hero-rise absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-3xl border border-border bg-card/90 shadow-[0_20px_60px_-20px_var(--accent)] backdrop-blur"
-            style={{ ["--rise-delay" as string]: "240ms" }}
-          >
-            <Image
-              src={hub.src}
-              alt={hub.alt}
-              width={64}
-              height={64}
-              unoptimized
-              className="h-16 w-16"
-            />
+          <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+            <SonarLogo size="md" />
           </div>
         )}
 

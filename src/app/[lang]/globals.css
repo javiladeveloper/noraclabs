@@ -204,6 +204,49 @@ body {
   animation: shine-sweep 0.8s ease;
 }
 
+/* Signature Norac Labs Sonar N logo rings */
+@keyframes sonar-wave {
+  0% {
+    transform: scale(0.82);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(3.25);
+    opacity: 0;
+  }
+}
+
+@keyframes sonar-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 34px rgba(56, 189, 248, 0.36);
+  }
+  50% {
+    box-shadow: 0 0 54px rgba(56, 189, 248, 0.62);
+  }
+}
+
+.sonar-ring {
+  will-change: transform, opacity;
+  animation: sonar-wave 2.7s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.sonar-ring-1 {
+  animation-delay: 0s;
+}
+
+.sonar-ring-2 {
+  animation-delay: 0.9s;
+}
+
+.sonar-ring-3 {
+  animation-delay: 1.8s;
+}
+
+.sonar-emblem {
+  animation: sonar-glow 2.7s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -218,7 +261,9 @@ body {
   .orb-a,
   .orb-b,
   .float-card,
-  .marquee-track {
+  .marquee-track,
+  .sonar-ring,
+  .sonar-emblem {
     animation: none;
   }
   .btn-shine::after {
