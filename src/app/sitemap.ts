@@ -5,7 +5,7 @@ import { locales } from "@/dictionaries";
 const BASE = "https://www.noraclabs.com";
 const LAST_MODIFIED = "2027-01-01";
 const SERVICIOS = servicios.map((s) => `/${s.slug}`);
-const PAGES = ["", "/desarrollo-de-software", ...SERVICIOS, "/disenos", "/referidos", "/fundador"];
+const PAGES = ["", "/desarrollo-de-software", ...SERVICIOS, "/disenos", "/calculadora", "/referidos", "/fundador"];
 const PRIORIDAD: Record<string, number> = {
   "": 1,
   "/desarrollo-de-software": 0.9,
@@ -15,8 +15,13 @@ const PRIORIDAD: Record<string, number> = {
   "/automatizacion-con-ia": 0.85,
   "/desarrollo-de-apps": 0.8,
   "/software-a-medida-para-clinicas": 0.8,
+  "/software-para-restaurantes": 0.85,
+  "/software-para-gimnasios": 0.85,
+  "/software-para-ferreterias-e-inventario": 0.85,
+  "/paginas-web-lima-y-arequipa": 0.9,
   "/disenos": 0.8,
-  "/referidos": 0.8,
+  "/calculadora": 0.85,
+  "/referidos": 0.85,
   "/fundador": 0.6,
 };
 

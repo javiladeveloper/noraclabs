@@ -20,11 +20,11 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   const isEs = lang === "es";
   const title = isEs
-    ? "Programa de Referidos · Gana 10% por cada cliente cerrado | Norac Labs"
-    : "Referral Program · Earn 10% per closed client | Norac Labs";
+    ? "Gana de S/ 200 a S/ 2,500+ por Referido (10%) | Norac Labs"
+    : "Earn 10% Cash per Referral ($60 – $750+) | Norac Labs";
   const description = isEs
-    ? "Recomienda a negocios que necesiten páginas web, software a medida o agentes de IA para WhatsApp y gana 10% en efectivo por Yape, Plin o transferencia al cierre."
-    : "Refer businesses that need websites, custom software or WhatsApp AI agents and earn 10% cash commission upon closing.";
+    ? "Recomienda a negocios que necesiten web, software a medida o IA para WhatsApp: tú ganas de S/ 200 a S/ 2,500+ en efectivo (10%) y tu referido recibe 3 demos visuales o diagnóstico gratis."
+    : "Refer businesses that need websites, custom software or WhatsApp AI: you earn 10% cash and your referral gets 3 free visual demos or a free tech audit.";
 
   return {
     title,
@@ -173,21 +173,45 @@ export default async function ReferidosPage({
           <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-5xl">
             {isEs ? (
               <>
-                Recomienda a Norac Labs y gana{" "}
-                <span className="text-accent">10% por cada cierre</span>
+                Gana de <span className="text-emerald-400">S/ 200 a S/ 2,500+</span>{" "}
+                por cada negocio que recomiendes
               </>
             ) : (
               <>
-                Refer Norac Labs and earn{" "}
-                <span className="text-accent">10% per closed client</span>
+                Earn <span className="text-emerald-400">10% cash</span> for every
+                business you refer
               </>
             )}
           </h1>
           <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
             {isEs
-              ? "¿Conoces a un dueño de negocio, clínica, tienda o empresa que pierde clientes en WhatsApp, sufre con cinco Excels o necesita una web o sistema a medida? Regístralo en 20 segundos y recibe tu comisión por Yape, Plin o transferencia apenas cierre."
-              : "Know a business owner, clinic or company that needs a website, WhatsApp AI agent or custom software? Register them in 20 seconds and earn cash when they sign."}
+              ? "Beneficio doble sin incomodidad: tú cobras el 10% en efectivo por Yape, Plin o transferencia apenas cierre, y tu referido recibe 3 demos visuales o un diagnóstico gratuito para su negocio."
+              : "Win-win double-sided reward: you earn 10% cash upon closing and your referral receives 3 free visual demos or a free technical audit."}
           </p>
+
+          {/* Tarjeta Win-Win Doble Incentivo (skill referrals) */}
+          <div className="mt-6 grid gap-3 sm:grid-cols-2">
+            <div className="rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-4">
+              <p className="font-mono text-xs font-bold uppercase text-emerald-300">
+                {isEs ? "LO QUE GANAS TÚ" : "WHAT YOU EARN"}
+              </p>
+              <p className="mt-1 text-sm font-semibold text-foreground">
+                {isEs
+                  ? "10% en efectivo (S/ 200 a S/ 2,500+) o 20% del 1er mes SaaS"
+                  : "10% cash on projects or 20% of 1st SaaS month"}
+              </p>
+            </div>
+            <div className="rounded-2xl border border-sky-400/40 bg-sky-500/10 p-4">
+              <p className="font-mono text-xs font-bold uppercase text-sky-300">
+                {isEs ? "LO QUE RECIBE TU REFERIDO" : "WHAT YOUR REFERRAL GETS"}
+              </p>
+              <p className="mt-1 text-sm font-semibold text-foreground">
+                {isEs
+                  ? "3 demos visuales gratis o diagnóstico operativo sin costo"
+                  : "3 free visual demos or a free operational audit"}
+              </p>
+            </div>
+          </div>
         </section>
 
         {/* 3 tarjetas de comisión */}

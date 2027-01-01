@@ -20,6 +20,14 @@
 - [Automatización con IA](https://www.noraclabs.com/es/automatizacion-con-ia): flujos automáticos para ventas, seguimiento, recordatorios y operaciones sin Excel manual.
 - [Desarrollo de apps móviles](https://www.noraclabs.com/es/desarrollo-de-apps): aplicaciones Android, iOS y web progresivas.
 - [Software a medida para clínicas](https://www.noraclabs.com/es/software-a-medida-para-clinicas): historias clínicas electrónicas, agenda y recordatorios automáticos por WhatsApp.
+- [Software para restaurantes y delivery](https://www.noraclabs.com/es/software-para-restaurantes): carta web, pedidos por WhatsApp, caja y SUNAT con Wappido y FacNow.
+- [Software para gimnasios](https://www.noraclabs.com/es/software-para-gimnasios): membresías, asistencias y recordatorios automáticos por WhatsApp con FitCore.
+- [Software para ferreterías e inventario](https://www.noraclabs.com/es/software-para-ferreterias-e-inventario): kardex multi-almacén, control de stock y facturación SUNAT con StockNow y FacNow.
+- [Páginas web en Lima y Arequipa](https://www.noraclabs.com/es/paginas-web-lima-y-arequipa): diseño web comercial enfocado en ventas por WhatsApp con 3 demos visuales gratis.
+
+## Herramienta Gratuita y Programa de Referidos
+- [Calculadora gratuita de fugas en WhatsApp y procesos manuales](https://www.noraclabs.com/calculadora): calcula en 10 segundos cuánta plata pierde un negocio al mes por demoras en WhatsApp o Excels desordenados.
+- [Programa de Referidos — Gana de S/ 200 a S/ 2,500+ (10%)](https://www.noraclabs.com/referidos): incentivo doble — el referidor cobra 10% en efectivo (o 20% del primer mes SaaS) por Yape/Plin/transferencia en 24h y su referido recibe 3 demos visuales o diagnóstico técnico gratis.
 
 ## 6 Productos SaaS Propios en Producción
 1. **Sania** (https://www.saniape.com): Software para clínicas, policlínicos y consultorios médicos/fisioterapia con historia clínica electrónica, agenda, caja y recordatorios por WhatsApp (+80 clínicas activas).

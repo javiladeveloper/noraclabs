@@ -125,6 +125,14 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             </li>
             <li>
               <a
+                href={`/${lang}/calculadora`}
+                className="transition-colors hover:text-foreground"
+              >
+                {lang === "es" ? "Calculadora de fugas (Gratis)" : "Leakage calculator (Free)"}
+              </a>
+            </li>
+            <li>
+              <a
                 href={`/${lang}/referidos`}
                 className="font-medium text-emerald-400 transition-colors hover:text-emerald-300"
               >

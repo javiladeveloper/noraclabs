@@ -841,6 +841,387 @@ export const servicios: Servicio[] = [
       en: "Which repetitive task do you want off your team's plate?",
     },
   },
+  {
+    slug: "software-para-restaurantes",
+    corto: { es: "Software para restaurantes", en: "Restaurant software" },
+    metaTitle: {
+      es: "Software para Restaurantes, Pollerías y Delivery en Perú | Norac Labs",
+      en: "Software for Restaurants & WhatsApp Delivery in Peru | Norac Labs",
+    },
+    metaDescription: {
+      es: "Carta web, pedidos por WhatsApp sin errores, control de cocina, caja, Yape/Plin y facturación SUNAT para restaurantes y pollerías en el Perú.",
+      en: "Digital menu, error-free WhatsApp orders, kitchen workflow, Yape/Plin and SUNAT billing for restaurants in Peru.",
+    },
+    serviceType: {
+      es: "Software para restaurantes y delivery por WhatsApp",
+      en: "Restaurant and WhatsApp delivery software",
+    },
+    h1: {
+      es: "Software para restaurantes y pollerías con pedidos por WhatsApp",
+      en: "Software for restaurants with automated WhatsApp ordering",
+    },
+    intro: {
+      es: "En hora punta el WhatsApp revienta, en caja anotan mal un delivery y en cocina salen platos equivocados. Implementamos Wappido y sistemas a medida para que tus clientes pidan desde tu carta web, paguen por Yape/Plin y la comanda entre ordenada a cocina y caja.",
+      en: "During rush hour WhatsApp explodes and kitchen orders get mixed up. We implement Wappido and custom systems so orders flow cleanly from digital menu to kitchen and cash register.",
+    },
+    whatsappText: {
+      es: "Hola Norac Labs, quiero ver una demo del software para mi restaurante o pollería.",
+      en: "Hi Norac Labs, I'd like a demo of your restaurant software.",
+    },
+    paraTiTitulo: { es: "Ideal para tu local si…", en: "Built for your restaurant if…" },
+    paraTi: [
+      {
+        es: "Pierdes pedidos en hora punta porque nadie alcanza a responder tantos WhatsApps.",
+        en: "You miss rush-hour orders because nobody can answer WhatsApp fast enough.",
+      },
+      {
+        es: "Cada noche la caja no cuadra entre efectivo, Yape, Plin y repartidores.",
+        en: "Cash register never balances across cash, Yape, Plin and riders.",
+      },
+      {
+        es: "Pagas comisiones altas a apps de delivery y quieres tu propio canal directo.",
+        en: "You pay steep marketplace commissions and want your own direct channel.",
+      },
+    ],
+    incluyeTitulo: { es: "Qué resuelve en tu restaurante", en: "What it solves" },
+    incluye: [
+      {
+        icon: "ai",
+        title: { es: "Carta web + pedidos por WhatsApp 24/7", en: "Digital menu + 24/7 WhatsApp orders" },
+        body: {
+          es: "Tus clientes eligen platos, extras y dirección en segundos sin esperar que alguien les mande fotos del menú.",
+          en: "Customers pick items, add-ons and address in seconds without waiting for manual replies.",
+        },
+      },
+      {
+        icon: "data",
+        title: { es: "Caja cuadrada y facturación SUNAT", en: "Balanced POS & SUNAT e-invoicing" },
+        body: {
+          es: "Control de efectivo, Yape/Plin y emisión de boletas y facturas electrónicas ante SUNAT en un clic.",
+          en: "Track cash, Yape/Plin and issue electronic SUNAT receipts in one click.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "Comandas sin teléfono malogrado", en: "Error-free kitchen tickets" },
+        body: {
+          es: "Cada pedido pasa claro de ventas a cocina y despacho con ubicación exacta del delivery.",
+          en: "Every order moves cleanly from counter to kitchen and delivery.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "Respaldado por Wappido y FacNow", en: "Backed by Wappido & FacNow" },
+    pruebaTexto: {
+      es: "Combinamos nuestros productos propios Wappido (pedidos y carta web) y FacNow (facturación SUNAT) con personalización a la medida de tu cocina.",
+      en: "We combine our own products Wappido and FacNow tailored to your kitchen operations.",
+    },
+    productos: ["wappido", "facnow", "leadai"],
+    faqs: [
+      {
+        q: { es: "¿Sirve para pollerías, cevicherías y cafeterías?", en: "Does it work for grills, cafes and dark kitchens?" },
+        a: {
+          es: "Sí. Funciona tanto para atención en salón como para recojo en tienda y delivery propio por WhatsApp.",
+          en: "Yes, for dine-in, pickup and direct WhatsApp delivery.",
+        },
+      },
+      {
+        q: { es: "¿Se conecta con boleta y factura electrónica SUNAT?", en: "Does it connect to SUNAT e-invoicing?" },
+        a: {
+          es: "Sí, integramos facturación electrónica SUNAT con FacNow para que no tengas que digitar doble.",
+          en: "Yes, integrated with FacNow for instant SUNAT receipts and invoices.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "¿Listo para vender más en hora punta sin perder pedidos?",
+      en: "Ready to sell more during rush hour without missed orders?",
+    },
+  },
+  {
+    slug: "software-para-gimnasios",
+    corto: { es: "Software para gimnasios", en: "Gym management software" },
+    metaTitle: {
+      es: "Software para Gimnasios y Centros Fitness en Perú | Norac Labs",
+      en: "Gym & Fitness Center Software in Peru | Norac Labs",
+    },
+    metaDescription: {
+      es: "Controla membresías, asistencias, alertas automáticas de renovación por WhatsApp y caja de tu gimnasio en el Perú con FitCore y Norac Labs.",
+      en: "Manage memberships, attendance, automated WhatsApp renewal alerts and POS for gyms in Peru.",
+    },
+    serviceType: { es: "Software de gestión para gimnasios", en: "Gym management software" },
+    h1: {
+      es: "Software para gimnasios: membresías, acceso y renovaciones por WhatsApp",
+      en: "Gym software: memberships, check-in and WhatsApp renewals",
+    },
+    intro: {
+      es: "Cuando controlas membresías en Excel, docenas de alumnos siguen entrando vencidos y nadie les recuerda renovar a tiempo. Con FitCore automatizas vencimientos por WhatsApp, controlas accesos y ves la caja diaria real de tu gimnasio.",
+      en: "Tracking memberships in spreadsheets means expired members keep walking in and renewals slip. FitCore automates WhatsApp renewal alerts, check-in and daily cash.",
+    },
+    whatsappText: {
+      es: "Hola Norac Labs, quiero ver una demo de FitCore / software para mi gimnasio.",
+      en: "Hi Norac Labs, I'd like a demo of FitCore for my gym.",
+    },
+    paraTiTitulo: { es: "Te sirve si tu gimnasio…", en: "Built for your gym if…" },
+    paraTi: [
+      {
+        es: "Pierde renovaciones cada mes porque nadie avisa 3 días antes por WhatsApp.",
+        en: "Loses monthly renewals because nobody sends timely WhatsApp reminders.",
+      },
+      {
+        es: "Lleva planes, congelamientos y pagos en hojas de Excel desordenadas.",
+        en: "Tracks memberships, freezes and payments in messy spreadsheets.",
+      },
+      {
+        es: "Quiere saber en 10 segundos cuántos alumnos activos y vencidos hay hoy.",
+        en: "Wants to know active vs. expired members in 10 seconds.",
+      },
+    ],
+    incluyeTitulo: { es: "Qué controlas desde el primer día", en: "What you control from day one" },
+    incluye: [
+      {
+        icon: "data",
+        title: { es: "Control de membresías y asistencias", en: "Memberships & attendance tracking" },
+        body: {
+          es: "Alta rápida de alumnos, planes mensuales/trimestrales, congelamientos y alerta inmediata si el plan venció.",
+          en: "Fast member onboarding, plans, freezes and instant expiration alerts.",
+        },
+      },
+      {
+        icon: "ai",
+        title: { es: "Recordatorios automáticos por WhatsApp", en: "Automated WhatsApp reminders" },
+        body: {
+          es: "Avisa antes del vencimiento y reactiva exalumnos con mensajes automáticos que recuperan ingresos mes a mes.",
+          en: "Remind before expiration and win back churned members automatically.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "Caja, suplementos y reportes en vivo", en: "Cash register, retail & live reports" },
+        body: {
+          es: "Registra inscripciones, venta de suplementos y pagos por Yape/Plin con cierre diario exacto.",
+          en: "Log memberships, supplements and Yape/Plin payments with exact daily closings.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "Operando hoy con FitCore", en: "Running live on FitCore" },
+    pruebaTexto: {
+      es: "FitCore es nuestro sistema propio diseñado para gimnasios, boxes y academias deportivas en el Perú, con soporte humano directo por WhatsApp.",
+      en: "FitCore is our own production platform for gyms and fitness studios in Peru.",
+    },
+    productos: ["fitcore", "leadai", "facnow"],
+    faqs: [
+      {
+        q: { es: "¿Sirve para gimnasios pequeños, boxes de CrossFit o academias?", en: "Does it work for boutique gyms, CrossFit or academies?" },
+        a: {
+          es: "Sí, se adapta desde estudios con 50 alumnos hasta gimnasios con múltiples sedes y horarios.",
+          en: "Yes, from 50-member studios to multi-branch gyms.",
+        },
+      },
+      {
+        q: { es: "¿Incluye acompañamiento para migrar nuestros datos de Excel?", en: "Do you help migrate our Excel sheets?" },
+        a: {
+          es: "Sí, nuestro equipo te ayuda a cargar tus alumnos activos para que arranques sin perder información.",
+          en: "Yes, our team helps import your active members cleanly.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "¿Quieres recuperar las renovaciones que hoy se te escapan?",
+      en: "Ready to recover the renewals slipping through the cracks?",
+    },
+  },
+  {
+    slug: "software-para-ferreterias-e-inventario",
+    corto: { es: "Software para ferreterías y stock", en: "Hardware store & inventory software" },
+    metaTitle: {
+      es: "Software para Ferreterías, Distribuidoras e Inventario en Perú | Norac Labs",
+      en: "Inventory & POS Software for Distributors and Retail in Peru | Norac Labs",
+    },
+    metaDescription: {
+      es: "Controla stock real, multi-almacén, compras, fiados y facturación SUNAT en un solo sistema. Deja atrás los 5 Excels con StockNow y FacNow.",
+      en: "Real-time multi-warehouse stock, purchasing, credit tracking and SUNAT e-invoicing in one system.",
+    },
+    serviceType: {
+      es: "Software de inventario, ventas y facturación SUNAT",
+      en: "Inventory, POS and SUNAT e-invoicing software",
+    },
+    h1: {
+      es: "Software para ferreterías, distribuidoras y control de inventario real",
+      en: "Software for hardware stores, distributors and real-time inventory",
+    },
+    intro: {
+      es: "Si vendes miles de códigos en Excel o guías en papel, el stock fantasma, las compras duplicadas y la merma te vacían la caja sin que lo notes. Con StockNow y FacNow ves tu inventario real, tus costos y tu ganancia diaria en 10 segundos.",
+      en: "Managing thousands of SKUs in Excel causes phantom stock, duplicate purchases and silent shrinkage. StockNow and FacNow give you real-time stock, costs and daily net profit in 10 seconds.",
+    },
+    whatsappText: {
+      es: "Hola Norac Labs, quiero ordenar el inventario y facturación de mi ferretería o distribuidora.",
+      en: "Hi Norac Labs, I want to streamline inventory and billing for my business.",
+    },
+    paraTiTitulo: { es: "Es para tu empresa si…", en: "Built for your business if…" },
+    paraTi: [
+      {
+        es: "En tu Excel figura stock que en el almacén ya no existe.",
+        en: "Your spreadsheet says you have stock that is missing on the shelf.",
+      },
+      {
+        es: "Facturas bien todo el mes, pero al final no ves tu ganancia real.",
+        en: "Sales look high all month, yet cash is tight on payday.",
+      },
+      {
+        es: "Necesitas controlar varias tiendas o almacenes con boletas, facturas y guías SUNAT.",
+        en: "You need multi-branch inventory linked directly to SUNAT e-invoicing.",
+      },
+    ],
+    incluyeTitulo: { es: "Qué integras en un solo sistema", en: "What you get in one system" },
+    incluye: [
+      {
+        icon: "data",
+        title: { es: "Kardex y stock en tiempo real", en: "Real-time stock & multi-warehouse" },
+        body: {
+          es: "Cada venta, compra o traslado descuenta automáticamente de tu almacén con alertas de stock mínimo.",
+          en: "Every sale, purchase or transfer updates stock automatically with low-stock alerts.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "Facturación SUNAT y guías en 1 clic", en: "1-click SUNAT billing & dispatch guides" },
+        body: {
+          es: "Boletas, facturas, notas de crédito y guías de remisión electrónicas conectadas al instante con tus ventas.",
+          en: "Electronic receipts, invoices and dispatch guides synced with every sale.",
+        },
+      },
+      {
+        icon: "architecture",
+        title: { es: "Cierre de caja y ganancia real diaria", en: "Daily closing & real profit dashboard" },
+        body: {
+          es: "Controla fiados, cuentas por cobrar, costos reales y utilidad neta cada noche desde tu celular.",
+          en: "Track credit accounts, real costs and net daily profit from your phone.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "Potenciado por StockNow y FacNow", en: "Powered by StockNow & FacNow" },
+    pruebaTexto: {
+      es: "Unimos StockNow (control de almacén y ventas) y FacNow (facturación SUNAT) con módulos a medida si manejas rutas de vendedores o despachos.",
+      en: "We combine StockNow and FacNow, plus custom modules for field sales and dispatch.",
+    },
+    productos: ["stocknow", "facnow", "leadai"],
+    faqs: [
+      {
+        q: { es: "¿Soporta códigos de barras y múltiples almacenes?", en: "Does it support barcodes and multiple warehouses?" },
+        a: {
+          es: "Sí, puedes escanear con lector de barras, controlar stock por sucursal y hacer traslados internos auditados.",
+          en: "Yes, with barcode scanning, per-branch stock and audited transfers.",
+        },
+      },
+      {
+        q: { es: "¿Puedo ver mis ventas y ganancia real desde el celular?", en: "Can I see sales and profit from my phone?" },
+        a: {
+          es: "Sí, el sistema funciona en la nube y te muestra ventas, costos y caja en tiempo real desde cualquier dispositivo.",
+          en: "Yes, cloud-based so you check sales, costs and cash live from any device.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "¿Listo para jubilar los 5 Excels y ver tu ganancia real?",
+      en: "Ready to retire your 5 spreadsheets and see real profit?",
+    },
+  },
+  {
+    slug: "paginas-web-lima-y-arequipa",
+    corto: { es: "Páginas web Lima y Arequipa", en: "Websites in Lima & Arequipa" },
+    metaTitle: {
+      es: "Diseño de Páginas Web en Lima, Arequipa y Perú (3 Demos Gratis) | Norac Labs",
+      en: "Commercial Website Design in Lima, Arequipa & Peru (3 Free Demos) | Norac Labs",
+    },
+    metaDescription: {
+      es: "Creamos páginas web comerciales rápidas para empresas en Lima, Arequipa, Tacna y todo el Perú, enfocadas en generar clientes por WhatsApp. Pide 3 demos visuales gratis.",
+      en: "Fast commercial websites for businesses in Lima, Arequipa, Tacna and Peru, built to generate WhatsApp leads. Request 3 free visual demos.",
+    },
+    serviceType: {
+      es: "Diseño de páginas web comerciales en Lima y Arequipa",
+      en: "Commercial website design in Lima and Arequipa",
+    },
+    h1: {
+      es: "Páginas web comerciales en Lima, Arequipa y todo el Perú",
+      en: "Commercial websites in Lima, Arequipa and across Peru",
+    },
+    intro: {
+      es: "Cuando un cliente busca tu servicio en Google y no encuentra una web seria, termina escribiéndole a tu competencia. Diseñamos páginas web rápidas, optimizadas para Google y conectadas a tu WhatsApp — y antes de empezar te mostramos 3 demos visuales gratis.",
+      en: "When buyers Google your service and find no credible website, they message your competitor. We build fast, SEO-ready websites connected to WhatsApp — starting with 3 free visual demos.",
+    },
+    whatsappText: {
+      es: "Hola Norac Labs, quiero solicitar mis 3 demos visuales gratis para mi página web.",
+      en: "Hi Norac Labs, I'd like to request my 3 free visual website demos.",
+    },
+    paraTiTitulo: { es: "Ideal para tu negocio si…", en: "Ideal for your business if…" },
+    paraTi: [
+      {
+        es: "Solo dependes de redes sociales y quieres captar clientes que buscan en Google en Lima, Arequipa o tu ciudad.",
+        en: "You only rely on social media and want buyers searching Google in Lima, Arequipa or your city.",
+      },
+      {
+        es: "Tu web actual carga lento, se ve antigua en celular o no genera mensajes a WhatsApp.",
+        en: "Your current site is slow, outdated on mobile or brings zero WhatsApp leads.",
+      },
+      {
+        es: "Quieres ver cómo luciría tu nueva web antes de invertir a ciegas.",
+        en: "You want to see visual demos of your new site before committing.",
+      },
+    ],
+    incluyeTitulo: { es: "Qué incluye tu página web", en: "What your website includes" },
+    incluye: [
+      {
+        icon: "architecture",
+        title: { es: "3 demos visuales gratis antes de aprobar", en: "3 free visual demos before you commit" },
+        body: {
+          es: "Te enviamos 3 propuestas visuales pensadas para tu rubro para que elijas la dirección exacta que quieres.",
+          en: "We share 3 tailored visual concepts so you pick the exact look you love.",
+        },
+      },
+      {
+        icon: "ai",
+        title: { es: "Optimizada para convertir por WhatsApp", en: "Built to convert on WhatsApp" },
+        body: {
+          es: "Estructura pensada para celular, botones directos a WhatsApp, formularios rápidos y opción de agente IA 24/7.",
+          en: "Mobile-first layout, direct WhatsApp buttons, fast forms and optional 24/7 AI agent.",
+        },
+      },
+      {
+        icon: "cloud",
+        title: { es: "SEO técnico y velocidad real en Google", en: "Technical SEO & fast load speed" },
+        body: {
+          es: "Construida con Next.js moderno, datos estructurados JSON-LD, SSL y lista para posicionar en Google y buscadores IA.",
+          en: "Built on modern Next.js with structured JSON-LD, SSL and search/AI visibility.",
+        },
+      },
+    ],
+    pruebaTitulo: { es: "Empresa formal peruana con resultados reales", en: "Formal Peruvian company with real results" },
+    pruebaTexto: {
+      es: "Somos NORAC LABS E.I.R.L. (RUC 20616346548). Atendemos empresas en Lima, Arequipa, Tacna, Trujillo, Cusco y todo el Perú con factura electrónica y soporte cercano.",
+      en: "NORAC LABS E.I.R.L. (RUC 20616346548), serving businesses across Lima, Arequipa, Tacna and Peru.",
+    },
+    productos: ["leadai", "sania", "wappido"],
+    faqs: [
+      {
+        q: { es: "¿Cómo funcionan las 3 demos visuales gratis?", en: "How do the 3 free visual demos work?" },
+        a: {
+          es: "Nos escribes por WhatsApp contándonos a qué se dedica tu negocio y te preparamos 3 propuestas visuales sin compromiso para que elijas la que más te guste.",
+          en: "Message us on WhatsApp about your business and we prepare 3 no-obligation visual concepts.",
+        },
+      },
+      {
+        q: { es: "¿Atienden empresas en Lima y Arequipa si están en Tacna?", en: "Do you serve Lima and Arequipa?" },
+        a: {
+          es: "Sí, trabajamos de forma remota con clientes en Lima, Arequipa, Tacna y todo el Perú con reuniones por Meet, seguimiento por WhatsApp y factura electrónica SUNAT.",
+          en: "Yes, we work remotely with clients across Lima, Arequipa, Tacna and all of Peru.",
+        },
+      },
+    ],
+    cierreTitulo: {
+      es: "¿Te enviamos hoy tus 3 demos visuales gratis?",
+      en: "Want your 3 free visual demos today?",
+    },
+  },
 ];
 
 export const servicioPorSlug = (slug: string) => servicios.find((s) => s.slug === slug);
